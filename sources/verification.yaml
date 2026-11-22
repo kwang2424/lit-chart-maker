@@ -431,3 +431,203 @@
     in the sources; the claim now says only what the two syllabi assign.'
   checked: 2026-11
   by: Claude (second AI check)
+- claim: strauss:spinoza-critique -> spinoza:ttp
+  hash: 17a8410c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:lectures-kant -> kant:cj
+  hash: 6719aa78
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: aristotle:poetics -> rhetoric
+  hash: 1dd6e792
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: aristotle:politics -> ne
+  hash: 08857f8a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: aristotle:posterior-analytics -> prior-analytics
+  hash: 4ac79abb
+  verdict: supported
+  note: 'Fixed in this pass: UVM sets a short Posterior Analytics passage in week 1, so the claim now
+    says the Prior Analytics unit comes first, not that the Prior is read first.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:cinema-2 -> cinema-1
+  hash: cbfa6313
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:dissemination -> plato:phaedrus
+  hash: 461446eb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:limited-inc -> margins
+  hash: eb593e83
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:elisabeth -> meditations
+  hash: 59beb402
+  verdict: supported
+  note: 'Fixed in this pass: ''the dualism of the Meditations'' is not in the SEP passage; the claim now
+    quotes only what it says.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:essays-1637 -> discourse
+  hash: e7ec94cb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:passions -> elisabeth
+  hash: 843a3a95
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:natural-right -> foundation
+  hash: 7e8684da
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:new-presentation -> foundation
+  hash: deaf03a4
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:system-ethics -> foundation
+  hash: d0e1921a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:wl-1804 -> wl-1801
+  hash: 1681a0ab
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:archaeology -> order-of-things
+  hash: c69d42a3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:birth-biopolitics -> security-territory
+  hash: d113f894
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:care-self -> use-pleasure
+  hash: 543302c1
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:use-pleasure -> hs1
+  hash: 0936f22c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:what-is-enlightenment -> kant:enlightenment
+  hash: ba10035a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> kant:kant-cpr
+  hash: ac955083
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: hegel:science-of-logic -> phenomenology
+  hash: e941e042
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:dreyfus-being-in-world -> being-and-time
+  hash: b71e4948
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:introduction-to-metaphysics -> presocratics
+  hash: 597f24f9
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:kant-problem -> kant:kant-cpr
+  hash: 0716cb6c
+  verdict: unclear
+  note: The cited SEP bibliography entry (GA3) only gives the title; nothing in the entry says this book
+    is an interpretation of the Critique, so the claim can't be confirmed from the source as cited.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:nietzsche-lectures -> nietzsche:will-to-power
+  hash: 1000866a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: jung:aion -> archetypes-cu
+  hash: e489117e
+  verdict: unclear
+  note: Neither Princeton volume description can be fetched, so the claim could not be re-read against
+    them.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: jung:symbols-transformation -> freud:interpretation-of-dreams
+  hash: f8b6f139
+  verdict: unclear
+  note: Hinkle's introduction supports the widening of libido beyond sexuality; the quoted 'first important
+    statement of his independent position' is from the Princeton page, which can't be fetched.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: kant:metaphysics-of-morals -> groundwork
+  hash: bc3485bd
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: medieval-philosophy:averroes-incoherence -> medieval-philosophy:incoherence
+  hash: f1044408
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: medieval-philosophy:ockham -> medieval-philosophy:scotus
+  hash: c1a48916
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:antichrist -> genealogy
+  hash: 370296b3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:case-of-wagner -> birth-of-tragedy
+  hash: 8b9db463
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:ecce-homo -> twilight
+  hash: ba1e9c49
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:ecce-homo -> zarathustra
+  hash: bc9e95cb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:kaufmann-nietzsche -> genealogy
+  hash: dc4f6ba7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:will-to-power -> genealogy
+  hash: b953bdee
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: plato:sophist -> theaetetus
+  hash: 3f5e94dd
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)

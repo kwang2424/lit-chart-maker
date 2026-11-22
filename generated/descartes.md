@@ -99,7 +99,7 @@ Letters from 1643 on in which Elisabeth probes the implications of his mind–bo
 
 **Read first:**
 
-- *Meditations on First Philosophy* — *helpful*. Elisabeth's questions probe "the implications of his commitment to mind-body dualism", the dualism of the Meditations.
+- *Meditations on First Philosophy* — *helpful*. Elisabeth's questions probe "the implications of his commitment to mind-body dualism".
   - Stanford Encyclopedia of Philosophy, *"Descartes' Life and Works"*, §4 The Principles [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
 
 ### 6. Principles of Philosophy (1644)

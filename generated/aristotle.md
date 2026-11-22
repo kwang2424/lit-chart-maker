@@ -111,7 +111,7 @@ The structure of scientific knowledge and demonstration (SEP §2). UCSD's course
 
 **Read first:**
 
-- *Prior Analytics* — *helpful*. Both ordered courses that teach the logic read the Prior Analytics, on the syllogism, before the Posterior Analytics, on demonstration.
+- *Prior Analytics* — *helpful*. Both ordered courses that teach the logic take their Prior Analytics unit, on the syllogism, before their Posterior Analytics unit, on demonstration (UVM also sets one short Posterior Analytics passage in its first week).
   - Monte Ransome Johnson, UC San Diego, *PHIL 101: Aristotle (Winter 2019)*, weeks 3–4 [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF, Winter 2019), accessed 2026-11; not yet reviewed by a person
   - J. Bailly, University of Vermont, *Aristotle on Everything (Fall 2024)*, weeks 6–8 [teaching] ✓ checked by Claude (AI) in Course syllabus (web page, Fall 2024), accessed 2026-11; not yet reviewed by a person
 
