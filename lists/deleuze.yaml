@@ -273,8 +273,8 @@ works:
       - work: plato:republic
         strength: context
         why: >
-          It attacks Plato's three-tiered system of Idea, copy and simulacrum
-          (DR 59–63).
+          Its critique of identity starts from Plato (DR 59–63); the IEP explains it through
+          Plato's three-tiered system of Idea, copy and simulacrum.
         sources:
           - source: iep-deleuze
             locator: "§4 Difference and Repetition"
@@ -365,12 +365,12 @@ works:
         strength: context
         why: >
           A Deleuze and Guattari course recommends reading Nietzsche's Genealogy
-          beforehand, and assigns it alongside Anti-Oedipus.
+          beforehand.
         sources:
           - source: syl-lsu-protevi
-            locator: "Suggested Readings; schedule week 4"
+            locator: Suggested Readings
             verified: true
-            checked_in: Course page and syllabus PDF, accessed 2026-11
+            checked_in: Course page, accessed 2026-11
       - work: marx:contribution-1859
         strength: context
         why: >

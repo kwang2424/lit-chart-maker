@@ -205,7 +205,7 @@ graph TD
 
 **Who builds on Isaiah Berlin**
 
-- *"Two Concepts of Liberty"* → *Between Past and Future: Eight Exercises in Political Thought* (Hannah Arendt) — context. MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's "Two Concepts of Liberty" (1958), the best-known modern statement of the question.
+- *"Two Concepts of Liberty"* → *Between Past and Future: Eight Exercises in Political Thought* (Hannah Arendt) — context. MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's "Two Concepts of Liberty" (1958).
 
 ## Sources
 

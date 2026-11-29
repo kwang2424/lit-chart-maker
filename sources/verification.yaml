@@ -631,3 +631,205 @@
   verdict: supported
   checked: 2026-11
   by: Claude (second AI check)
+- claim: plato:timaeus -> republic
+  hash: 204b27b0
+  verdict: supported
+  note: 'Fixed in this pass: the SEP says ''some of the principal'' doctrines; the claim now quotes it.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: sartre:critique-dialectical -> being-nothingness
+  hash: efce6f0f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: sartre:imaginary -> imagination
+  hash: 485b7b9c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schelling:of-the-i -> fichte:foundation
+  hash: 2bfc236c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: spinoza:ppc -> descartes:principles
+  hash: a59548fb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: strauss:city-and-man -> aristotle:politics
+  hash: 3f156661
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: strauss:city-and-man -> plato:republic
+  hash: 154f327a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:between-past-future -> berlin:two-concepts
+  hash: 90103d7b
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''the best-known modern statement of the question'', which no source
+    says.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:human-condition -> heidegger:being-and-time
+  hash: 4e5f01e0
+  verdict: supported
+  note: 'Fixed in this pass: Wolin''s course reads Being and Time in its third session, not at the start.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:human-condition -> marx:capital-1
+  hash: 79f142bf
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:human-condition -> plato:republic
+  hash: 41c6923a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: bergson:creative-evolution -> kant:kant-cpr
+  hash: aea81b44
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: bergson:creative-evolution -> plato:timaeus
+  hash: 816347d8
+  verdict: supported
+  note: 'Fixed in this pass: Chapter IV cites the Timaeus phrase; ''turns on'' went beyond the text.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: bergson:time-and-free-will -> kant:kant-cpr
+  hash: f4791ad7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin:two-concepts -> hegel:philosophy-of-history
+  hash: 444efdbd
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin:two-concepts -> kant:groundwork
+  hash: 62cd5a5b
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin:two-concepts -> rousseau:social-contract
+  hash: 63b0645f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> freud:three-essays
+  hash: 5e9ad581
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> marx:contribution-1859
+  hash: 07f12502
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> marx:value-price-profit
+  hash: bee38272
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> nietzsche:genealogy
+  hash: 33d4976c
+  verdict: supported
+  note: 'Fixed in this pass: the fetchable course page recommends the Genealogy beforehand; that the course
+    assigns it in week 4 could not be confirmed, and the list''s survey records only Anti-Oedipus and
+    A Thousand Plateaus for it.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:bergsonism -> bergson:creative-evolution
+  hash: 1c825ae0
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:bergsonism -> bergson:time-and-free-will
+  hash: 1c825ae0
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition -> heidegger:being-and-time
+  hash: 4462f243
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition -> kants-critical-philosophy
+  hash: cc3de29c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition -> plato:republic
+  hash: 96a3dfe2
+  verdict: supported
+  note: 'Fixed in this pass: the IEP gives DR 59–63 for the critique starting from Plato, and explains
+    the three-tiered system from the Logic of Sense, not DR 59–63.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:nietzsche-and-philosophy -> hegel:phenomenology
+  hash: cc964398
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:grammatology -> heidegger:being-and-time
+  hash: 324f6ccc
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''the word all three 1967 books use'', which the SEP passage doesn''t
+    say; it does call deconstruction ''the most famous of Derrida''s terms''.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:grammatology -> rousseau:confessions
+  hash: abef6c9a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:foundation -> descartes:discourse
+  hash: 629f0e96
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:foundation -> spinoza:ethics
+  hash: b0577ba7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:discipline-punish -> nietzsche:genealogy
+  hash: '21131403'
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:hs1 -> nietzsche:will-to-power
+  hash: f8d1763f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:beyond-pleasure -> plato:symposium
+  hash: fcbc0a93
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:beyond-pleasure -> schopenhauer:wwr
+  hash: '92517338'
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:civilization -> future-of-an-illusion
+  hash: d7b47651
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:three-essays -> interpretation-of-dreams
+  hash: 47032a94
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: hegel:phenomenology -> kant:kant-cpr
+  hash: 56b9e7c3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)

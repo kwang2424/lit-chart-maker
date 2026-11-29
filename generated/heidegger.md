@@ -341,9 +341,9 @@ graph TD
 
 **Who builds on Martin Heidegger**
 
-- *Being and Time* → *The Human Condition* (Hannah Arendt) — context. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course opens with Being and Time.
+- *Being and Time* → *The Human Condition* (Hannah Arendt) — context. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course reads Being and Time in its third session, "Arendt and Heidegger I".
 - *Being and Time* → *Difference and Repetition* (Gilles Deleuze) — context. Its history of how difference was subordinated to identity runs "from Plato (DR 59-63) to Heidegger (DR 64-6)".
-- *Being and Time* → *Of Grammatology* (Jacques Derrida) — context. "Deconstruction", the word all three 1967 books use for his project: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
+- *Being and Time* → *Of Grammatology* (Jacques Derrida) — context. On "deconstruction", his best-known term: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
 - *Being and Time* → *Phenomenology of Perception* (Maurice Merleau-Ponty) — context. It reflects "his deepened engagement with other thinkers in this tradition, such as Eugen Fink and Martin Heidegger".
 - *Being and Time* → *Being and Nothingness: An Essay on Phenomenological Ontology* (Jean-Paul Sartre) — context. Its "human reality" is "his gloss on Heidegger's conception of Dasein", and its account of nothingness answers Heidegger's.
 

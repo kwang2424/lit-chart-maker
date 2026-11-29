@@ -150,7 +150,7 @@ His major solo work, and the hardest book on this list. Go slowly.
 
 - *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. Its history of how difference was subordinated to identity runs "from Plato (DR 59-63) to Heidegger (DR 64-6)".
   - Internet Encyclopedia of Philosophy, *"Gilles Deleuze (1925–1995)"*, §4 Difference and Repetition [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
-- *Republic* (from the [Plato list](plato.md)) — *context*. It attacks Plato's three-tiered system of Idea, copy and simulacrum (DR 59–63).
+- *Republic* (from the [Plato list](plato.md)) — *context*. Its critique of identity starts from Plato (DR 59–63); the IEP explains it through Plato's three-tiered system of Idea, copy and simulacrum.
   - Internet Encyclopedia of Philosophy, *"Gilles Deleuze (1925–1995)"*, §4 Difference and Repetition [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
 - *Nietzsche and Philosophy* — *helpful*. His studies of other philosophers were "preliminary sketches" for this book, and he said "It was Nietzsche who extricated me" from academic history of philosophy.
   - Daniel Smith, John Protevi, Daniela Voss, *"Gilles Deleuze", Stanford Encyclopedia of Philosophy*, §3.1 Difference and Repetition [scholarly] ✓ checked by Claude (AI) in SEP online (2022 revision), accessed 2026-11; not yet reviewed by a person
@@ -207,8 +207,8 @@ Deliberately shocking in style. The English edition has a preface by Foucault.
 
 - *Difference and Repetition* — *helpful*. The books with Guattari take the framework of Difference and Repetition and make it material and political.
   - Daniel Smith, John Protevi, Daniela Voss, *"Gilles Deleuze", Stanford Encyclopedia of Philosophy*, §4 Collaboration with Guattari [scholarly] ✓ checked by Claude (AI) in SEP online (2022 revision), accessed 2026-11; not yet reviewed by a person
-- *On the Genealogy of Morality* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand, and assigns it alongside Anti-Oedipus.
-  - John Protevi, Louisiana State University, *French 7410: Deleuze and Guattari (Fall 2013)*, Suggested Readings; schedule week 4 [teaching] ✓ checked by Claude (AI) in Course page and syllabus PDF, accessed 2026-11; not yet reviewed by a person
+- *On the Genealogy of Morality* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand.
+  - John Protevi, Louisiana State University, *French 7410: Deleuze and Guattari (Fall 2013)*, Suggested Readings [teaching] ✓ checked by Claude (AI) in Course page, accessed 2026-11; not yet reviewed by a person
 - *Preface to A Contribution to the Critique of Political Economy* (from the [Karl Marx list](marx.md)) — *context*. Its central idea, "desiring-production", is a critique of both Marx and Freud. A Deleuze and Guattari course suggests reading Marx's 1859 Preface beforehand.
   - John Protevi, Louisiana State University, *French 7410: Deleuze and Guattari (Fall 2013)*, Suggested Readings [teaching] ✓ checked by Claude (AI) in Course page, accessed 2026-11; not yet reviewed by a person
   - Daniel Smith, John Protevi, Daniela Voss, *"Gilles Deleuze", Stanford Encyclopedia of Philosophy*, §4.1 Anti-Oedipus [scholarly] ✓ checked by Claude (AI) in SEP online (2022 revision), accessed 2026-11; not yet reviewed by a person
@@ -396,9 +396,9 @@ graph TD
 - *Creative Evolution* (Henri Bergson) → *Bergsonism* — context. It builds on arguments from Bergson's Creative Evolution and Time and Free Will.
 - *Ethics* (Baruch Spinoza) → *Expressionism in Philosophy: Spinoza* — context. It is a reading of Spinoza, whom Deleuze called the "prince" of philosophers.
 - *Being and Time* (Martin Heidegger) → *Difference and Repetition* — context. Its history of how difference was subordinated to identity runs "from Plato (DR 59-63) to Heidegger (DR 64-6)".
-- *Republic* (Plato) → *Difference and Repetition* — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (DR 59–63).
+- *Republic* (Plato) → *Difference and Repetition* — context. Its critique of identity starts from Plato (DR 59–63); the IEP explains it through Plato's three-tiered system of Idea, copy and simulacrum.
 - *Republic* (Plato) → *The Logic of Sense* — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (the appendix, LS 253–65).
-- *On the Genealogy of Morality* (Friedrich Nietzsche) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand, and assigns it alongside Anti-Oedipus.
+- *On the Genealogy of Morality* (Friedrich Nietzsche) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand.
 - *Preface to A Contribution to the Critique of Political Economy* (Karl Marx) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. Its central idea, "desiring-production", is a critique of both Marx and Freud. A Deleuze and Guattari course suggests reading Marx's 1859 Preface beforehand.
 - *Value, Price and Profit* (Karl Marx) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. The same course also suggests Marx's Value, Price and Profit as preparation.
 - *Three Essays on the Theory of Sexuality* (Sigmund Freud) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. The Freud side of its critique: the same course suggests Freud's Three Essays on sexuality as preparation.
