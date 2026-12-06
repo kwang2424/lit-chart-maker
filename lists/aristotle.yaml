@@ -152,8 +152,9 @@ works:
       - work: prior-analytics
         strength: helpful
         why: >
-          Both ordered courses that teach the logic read the Prior Analytics, on the
-          syllogism, before the Posterior Analytics, on demonstration.
+          Both ordered courses that teach the logic take their Prior Analytics unit, on the
+          syllogism, before their Posterior Analytics unit, on demonstration (UVM also sets
+          one short Posterior Analytics passage in its first week).
         sources:
           - source: syl-ucsd-johnson
             locator: weeks 3–4

@@ -383,7 +383,7 @@ graph TD
 **Who builds on Friedrich Nietzsche**
 
 - *On the Genealogy of Morality* → *Nietzsche and Philosophy* (Gilles Deleuze) — helpful. It reads the Genealogy's method and its "noble" forces as the core of Nietzsche's philosophy.
-- *On the Genealogy of Morality* → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* (Gilles Deleuze) — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand, and assigns it alongside Anti-Oedipus.
+- *On the Genealogy of Morality* → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* (Gilles Deleuze) — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand.
 - *The Birth of Tragedy* → *History of Madness* (Michel Foucault) — context. The IEP: it "resembles Friedrich Nietzsche's Birth of Tragedy in style and form", with a reason/unreason split like the Apollonian/Dionysian one.
 - *On the Genealogy of Morality* → *"Nietzsche, Genealogy, History"* (Michel Foucault) — helpful. His term "genealogy" was meant "to evoke Nietzsche's genealogy of morals"; UBC's course reads this essay straight after On the Genealogy of Morality.
 - *On the Genealogy of Morality* → *Discipline and Punish: The Birth of the Prison* (Michel Foucault) — context. Genealogy, "first deployed in Discipline and Punish", was meant to evoke Nietzsche's genealogy of morals.

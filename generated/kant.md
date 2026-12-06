@@ -95,7 +95,7 @@ The book Schopenhauer and Deleuze rework. Courses start with the two Prefaces an
   - Immanuel Kant, *The Critique of Pure Reason (Meiklejohn trans.)*, Refutation of Idealism (B 274) [author] ✓ checked by Claude (AI) in Meiklejohn trans., Project Gutenberg #4280; not yet reviewed by a person
 - *Republic* (from the [Plato list](plato.md)) — *context*. The Transcendental Dialectic opens its account of "ideas" with Plato's use of the word, and defends "the Platonic Republic" against the charge of being idle "imaginary perfection".
   - Immanuel Kant, *The Critique of Pure Reason (Meiklejohn trans.)*, Transcendental Dialectic, Book I, Section I, "Of Ideas in General" [author] ✓ checked by Claude (AI) in Meiklejohn trans., Project Gutenberg #4280; not yet reviewed by a person
-- *Routledge Philosophy Guidebook to Kant and the Critique of Pure Reason* — *context*. Three of the surveyed courses recommend Gardner's guide as the accessible commentary, "presented in the same order as the text". Read it alongside.
+- *Routledge Philosophy Guidebook to Kant and the Critique of Pure Reason* — *context*. Three course syllabi (two of them by the same instructor) recommend Gardner's guide as the introductory commentary, "presented in the same order as the text"; Oregon's requires reading a commentary alongside the text.
   - University of Florida, *PHH 4930: Seminar in a Major Philosopher: Kant (Spring 2026)*, recommended secondary reading [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
   - Charles Goldhaber, *PHIL 335: Topics in Modern European Philosophy: Kant*, recommended secondary reading [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
   - Zambrana, University of Oregon, *PHIL 453/553: Kant's Critique of Pure Reason*, "On CPR – Introductory" [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
@@ -236,9 +236,9 @@ graph TD
 - *Critique of Pure Reason* → *Daybreak* (Friedrich Nietzsche) — context. The 1886 Preface argues that all philosophers, "including Kant himself", built "under the seductive influence of morality", quoting the Critique of Pure Reason's "majestic moral edifices".
 - *Groundwork of the Metaphysics of Morals* → *The Antichrist* (Friedrich Nietzsche) — context. §11 begins "A word now against Kant as a moralist": a virtue rooted in "mere respect for the concept of 'virtue'", in "duty" and "good for its own sake", is "pernicious".
 - *Critique of the Power of Judgment* → *Ideas for a Philosophy of Nature* (F. W. J. Schelling) — context. The IEP names Kant's Critique of Judgment, with Fichte's Wissenschaftslehre, as "of decisive importance for Schelling's early philosophical career".
-- *Prolegomena to Any Future Metaphysics* → *On the Fourfold Root of the Principle of Sufficient Reason* (Arthur Schopenhauer) — helpful. Its claim that the subject–object distinction is the condition of all knowledge comes from Kant's first Critique.
+- *Critique of Pure Reason* → *On the Fourfold Root of the Principle of Sufficient Reason* (Arthur Schopenhauer) — helpful. Its claim that the subject–object distinction is the condition of all knowledge comes from Kant's first Critique.
 - *Prolegomena to Any Future Metaphysics* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — required. "The philosophy of Kant ... is the only philosophy with which a thorough acquaintance is directly presupposed." Kant wrote the Prolegomena as "a preliminary exercise" and the "plan" of the Critique, for readers who found the Critique hard to follow.
-- *Critique of Pure Reason* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — helpful. The Kant he presupposes and criticizes in his appendix is above all the Critique.
+- *Critique of Pure Reason* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — helpful. The preface asks readers to know "the principal writings of Kant", and the book's criticisms of Kant cite the Critique of Pure Reason by page.
 
 ## Sources
 

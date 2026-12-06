@@ -162,7 +162,7 @@ Plato's account of the cosmos and its making.
 
 **Read first:**
 
-- *Republic* — *helpful*. It opens with a reminder of the principal ethical and political doctrines of the Republic.
+- *Republic* — *helpful*. It opens with a reminder of "some of the principal ethical and political doctrines" of the Republic.
   - Richard Kraut, *"Plato", Stanford Encyclopedia of Philosophy*, §11 The historical Socrates: early, middle, and late dialogues [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 11. Parmenides
@@ -247,8 +247,8 @@ graph TD
 
 - *Republic* → *The Human Condition* (Hannah Arendt) — context. It argues against the tradition in which "Platonism, Stoicism and Christianity elevated the sphere of contemplation above the sphere of action".
 - *Republic* → *Politics* (Aristotle) — context. It argues with Plato's Republic directly: "when Socrates, in Plato's Republic, says that a city is necessarily composed of four sorts of people, he speaks elegantly but not correctly".
-- *Timaeus* → *Creative Evolution* (Henri Bergson) — context. Chapter IV's history of the philosophy of Forms turns on Plato's account of time as "a moving image of eternity" (Timaeus 37 D).
-- *Republic* → *Difference and Repetition* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (DR 59–63).
+- *Timaeus* → *Creative Evolution* (Henri Bergson) — context. Chapter IV's account of the philosophy of Forms cites Plato's description of time as "a moving image of eternity" (Timaeus 37 D).
+- *Republic* → *Difference and Repetition* (Gilles Deleuze) — context. Its critique of identity starts from Plato (DR 59–63); the IEP explains it through Plato's three-tiered system of Idea, copy and simulacrum.
 - *Republic* → *The Logic of Sense* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (the appendix, LS 253–65).
 - *Phaedrus* → *Dissemination* (Jacques Derrida) — helpful. "Plato's Pharmacy" is a reading of the Phaedrus; Oregon's course teaches it as "Reading Plato with Derrida".
 - *Symposium* → *Beyond the Pleasure Principle* (Sigmund Freud) — context. To derive an instinct from the need to restore an earlier state, Freud turns to "the theory that Plato in his Symposium puts into the mouth of Aristophanes".

@@ -115,8 +115,7 @@ works:
         strength: context
         why: >
           Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes,
-          and Kant all rest on a conception of time"; Aristotle's account of time is in
-          Physics IV.
+          and Kant all rest on a conception of time".
         sources:
           - source: sep-heidegger
             locator: "§2 Being and Time"
@@ -153,7 +152,7 @@ works:
             checked_in: Course syllabus, accessed 2026-11
       - work: blattner-guide
         strength: context
-        why: Two of the surveyed courses recommend a reader's guide to read alongside it.
+        why: Two of the surveyed courses use it alongside the text; Georgetown assigns it, Windsor recommends it.
         sources:
           - source: syl-georgetown-blattner
             locator: recommended texts

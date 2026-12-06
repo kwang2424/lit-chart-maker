@@ -328,7 +328,7 @@ works:
     after:
       - work: republic
         strength: helpful
-        why: It opens with a reminder of the principal ethical and political doctrines of the Republic.
+        why: It opens with a reminder of "some of the principal ethical and political doctrines" of the Republic.
         sources:
           - source: sep-plato
             locator: "§11 The historical Socrates: early, middle, and late dialogues"

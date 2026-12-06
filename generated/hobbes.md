@@ -69,7 +69,7 @@ Written late in his exile in Paris. Its structure is like the Elements of Law's,
 
 - *De Cive (On the Citizen)* — *context*. The IEP: Leviathan "expands on the argument of De Cive".
   - Internet Encyclopedia of Philosophy, *"Thomas Hobbes: Moral and Political Philosophy"*, §1 Introduction [scholarly] ✓ checked by Claude (AI) in IEP entry, accessed 2026-11; not yet reviewed by a person
-- *The Prince* (from the [Niccolò Machiavelli list](machiavelli.md)) — *context*. Yale's Directed Studies and Youngstown State's survey courses read Leviathan straight after Machiavelli.
+- *The Prince* (from the [Niccolò Machiavelli list](machiavelli.md)) — *context*. Yale's Directed Studies, which opens with The Prince, reads Leviathan in the same week as Machiavelli's Discourses.
   - Directed Studies, Yale University, *Historical and Political Thought (Spring 2023)*, weeks 1–3 [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
 
 ### 3. The Elements of Law, Natural and Politic (1640)
@@ -146,12 +146,12 @@ graph TD
 
 **Builds on**
 
-- *The Prince* (Niccolò Machiavelli) → *Leviathan* — context. Yale's Directed Studies and Youngstown State's survey courses read Leviathan straight after Machiavelli.
+- *The Prince* (Niccolò Machiavelli) → *Leviathan* — context. Yale's Directed Studies, which opens with The Prince, reads Leviathan in the same week as Machiavelli's Discourses.
 
 **Who builds on Thomas Hobbes**
 
 - *The Elements of Law, Natural and Politic* → *A Treatise of Human Nature* (David Hume) — context. The SEP on Hobbes: "Russell (1985; 2008) argues convincingly that Hume modelled the structure of the Treatise on that of Hobbes's Elements of Law".
-- *Leviathan* → *Second Treatise of Government* (John Locke) — context. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies and Florida's course read Locke straight after Hobbes.
+- *Leviathan* → *Second Treatise of Government* (John Locke) — context. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies reads the Second Treatise in the same week as Leviathan.
 - *Leviathan* → *Discourse on the Origin of Inequality (Second Discourse)* (Jean-Jacques Rousseau) — context. It argues against Hobbes's state of nature: "let us beware concluding with Hobbes, that man, as having no idea of goodness, must be naturally bad".
 - *Leviathan* → *The Social Contract* (Jean-Jacques Rousseau) — context. Book I ch. 2: "The reasoning of Caligula agrees with that of Hobbes and Grotius." The SEP: its natural freedom is "reminiscent of Hobbes's 'right of nature' in Leviathan".
 - *Leviathan* → *Theological-Political Treatise* (Baruch Spinoza) — context. Its account of the state of nature (ch. 16) echoes Hobbes; the SEP: "Spinoza was clearly influenced by his reading of that British thinker".

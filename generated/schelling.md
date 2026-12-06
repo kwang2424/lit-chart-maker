@@ -182,7 +182,7 @@ graph TD
 
 **Who builds on F. W. J. Schelling**
 
-- *Presentation of My System of Philosophy* → *Phenomenology of Spirit* (G. W. F. Hegel) — context. Its Preface mocks an Absolute that is, in the IEP's words, "the night where all cows are black"; the IEP and SEP read this as aimed at Schelling's identity philosophy (Schelling asked Hegel whether it was meant for him).
+- *Presentation of My System of Philosophy* → *Phenomenology of Spirit* (G. W. F. Hegel) — context. Its Preface mocks an Absolute that is, in the IEP's words, "the night where all cows are black"; the IEP reads this as aimed at Schelling's notion of absolute indifference (Schelling asked Hegel whether it was meant for him).
 - *Philosophical Investigations into the Essence of Human Freedom* → *The Metaphysics of German Idealism: Schelling's Freedom essay (lecture course, 1941)* (Martin Heidegger) — required. It is a lecture course interpreting Schelling's Philosophical Investigations into the Essence of Human Freedom (1809).
 
 ## Sources

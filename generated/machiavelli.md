@@ -91,7 +91,7 @@ An exposition of the principles of republican rule "masquerading as a commentary
 
 **Read first:**
 
-- *The Prince* — *helpful*. The Prince sets aside republics, "inasmuch as in another place I have written of them at length"; the SEP reads the two works together and contrasts their conclusions. Every course surveyed that assigns both reads The Prince first.
+- *The Prince* — *helpful*. The Prince sets aside republics, "inasmuch as in another place I have written of them at length"; the SEP notes that he referred to The Prince in the Discourses "in a way that suggests he viewed the former as a companion to the latter". Every course surveyed that assigns both reads The Prince first.
   - Niccolò Machiavelli, *The Prince (with the Marriott edition's introduction)*, ch. II, opening sentence [author] ✓ checked by Claude (AI) in Marriott trans., Project Gutenberg #1232; not yet reviewed by a person
   - Stanford Encyclopedia of Philosophy, *"Niccolò Machiavelli"*, §6 The Discourses on Livy [scholarly] ✓ checked by Claude (AI) in SEP entry (revision of Dec 2023), accessed 2026-11; not yet reviewed by a person
 
@@ -144,7 +144,7 @@ graph TD
 
 **Who builds on Niccolò Machiavelli**
 
-- *The Prince* → *Leviathan* (Thomas Hobbes) — context. Yale's Directed Studies and Youngstown State's survey courses read Leviathan straight after Machiavelli.
+- *The Prince* → *Leviathan* (Thomas Hobbes) — context. Yale's Directed Studies, which opens with The Prince, reads Leviathan in the same week as Machiavelli's Discourses.
 - *The Prince* → *The Social Contract* (Jean-Jacques Rousseau) — context. Book III ch. 6, on monarchy: Machiavelli "professed to teach kings; but it was the people he really taught. His Prince is the book of Republicans."
 - *Discourses on Livy* → *Thoughts on Machiavelli* (Leo Strauss) — context. Yale's political theory exam list sets it among the readings on The Prince and The Discourses.
 - *The Prince* → *Thoughts on Machiavelli* (Leo Strauss) — context. A study of Machiavelli, in which he "pronounced Machiavelli's 'anti- theological ire' the source of modernity".

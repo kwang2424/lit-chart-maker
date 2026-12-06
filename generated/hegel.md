@@ -74,9 +74,9 @@ Consciousness climbs from sense-certainty to absolute knowing; includes the famo
 
 **Read first:**
 
-- *Presentation of My System of Philosophy* (from the [F. W. J. Schelling list](schelling.md)) — *context*. Its Preface mocks an Absolute that is, in the IEP's words, "the night where all cows are black"; the IEP and SEP read this as aimed at Schelling's identity philosophy (Schelling asked Hegel whether it was meant for him).
+- *Presentation of My System of Philosophy* (from the [F. W. J. Schelling list](schelling.md)) — *context*. Its Preface mocks an Absolute that is, in the IEP's words, "the night where all cows are black"; the IEP reads this as aimed at Schelling's notion of absolute indifference (Schelling asked Hegel whether it was meant for him).
   - Internet Encyclopedia of Philosophy, *"Friedrich Wilhelm Joseph von Schelling (1775—1854)"*, on Hegel's Phenomenology (§1) [scholarly] ✓ checked by Claude (AI) in IEP entry, accessed 2026-11; not yet reviewed by a person
-- *Routledge Philosophy Guidebook to Hegel and the Phenomenology of Spirit* — *context*. Two surveyed courses recommend Stern's guidebook as a commentary to read alongside.
+- *Routledge Philosophy Guidebook to Hegel and the Phenomenology of Spirit* — *context*. Three surveyed courses list Stern's guidebook among the commentaries to read alongside it.
   - Rocío Zambrana, University of Oregon, *PHIL 453/553: Hegel's Phenomenology of Spirit (Spring 2019)*, commentaries on the Phenomenology [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
   - UC Riverside, *PHIL 282: Graduate Seminar, Hegel's Phenomenology of Spirit*, secondary literature [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
   - University of Edinburgh, *PHIL10047: The Early Continentals: Hegel and Nietzsche, course guide (2017–18)*, course guide (Stern's guidebook 'is really helpful') [teaching] ✓ checked by Claude (AI) in Course guide (PDF), accessed 2026-11; not yet reviewed by a person
@@ -188,7 +188,7 @@ graph TD
 
 **Builds on**
 
-- *Presentation of My System of Philosophy* (F. W. J. Schelling) → *Phenomenology of Spirit* — context. Its Preface mocks an Absolute that is, in the IEP's words, "the night where all cows are black"; the IEP and SEP read this as aimed at Schelling's identity philosophy (Schelling asked Hegel whether it was meant for him).
+- *Presentation of My System of Philosophy* (F. W. J. Schelling) → *Phenomenology of Spirit* — context. Its Preface mocks an Absolute that is, in the IEP's words, "the night where all cows are black"; the IEP reads this as aimed at Schelling's notion of absolute indifference (Schelling asked Hegel whether it was meant for him).
 - *Critique of Pure Reason* (Immanuel Kant) → *Phenomenology of Spirit* — context. The SEP traces Hegel's idea of a "phenomenology" as a propaedeutic to Kant, and Edinburgh's course spends two weeks on Kant "setting us up to see how Hegel's Phenomenology is shaped by it".
 - *Parmenides* (Plato) → *Science of Logic* — context. In his lectures on the history of philosophy, the dialectic "familiar from the Phenomenology and the Logic, comes to fruition in Plato's dialogue Parmenides".
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* (J. G. Fichte) → *Encyclopaedia of the Philosophical Sciences (esp. Part I, the "Lesser Logic")* — context. The Logic credits Fichte: "To the philosophy of Fichte belongs the great merit of having called attention to the need of exhibiting the necessity of these categories and giving a genuine deduction of them."

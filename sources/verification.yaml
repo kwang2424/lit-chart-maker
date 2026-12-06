@@ -215,3 +215,836 @@
   verdict: supported
   checked: 2026-11
   by: Claude (second AI check)
+- claim: aristotle (beginner)
+  hash: 7dba32b1
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin (beginner)
+  hash: 665b2d2f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: jung (beginner)
+  hash: d91c8a31
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: kierkegaard (beginner)
+  hash: 52f50a87
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: medieval-literature:paradiso -> medieval-literature:purgatorio
+  hash: 2dec15c7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: medieval-literature:purgatorio -> medieval-literature:inferno
+  hash: dc85be74
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche (beginner)
+  hash: '50983050'
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schopenhauer (beginner)
+  hash: fa6e9280
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: spinoza (beginner)
+  hash: 0fc3af3f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:meditations -> discourse
+  hash: '62574223'
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:foundation -> concept-wl
+  hash: 71e745e7
+  verdict: supported
+  note: 'Fixed in this pass: the Hagen page lists presentation topics, not dated sessions; the claim now
+    says the overview is the first topic.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:foundation -> kant:kant-cpr
+  hash: 43329ff8
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:hs1 -> discipline-punish
+  hash: 726c0570
+  verdict: supported
+  note: 'Fixed in this pass: four surveyed courses, three of which assign both; the claim now says ''the
+    three surveyed courses that assign both''.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:ngh -> nietzsche:genealogy
+  hash: b1d09988
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:civilization -> beyond-pleasure
+  hash: 94995fa7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: husserl:cartesian-meditations -> descartes:meditations
+  hash: a2b34145
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: jung:archetypes-cu -> two-essays
+  hash: e6dd9b41
+  verdict: unclear
+  note: Neither Princeton volume description can be fetched, so the claim could not be re-read against
+    them.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: kant:kant-cpr -> prolegomena
+  hash: eb752f44
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: kierkegaard:postscript -> fragments
+  hash: f56eaf10
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: lyotard:differend -> postmodern-condition
+  hash: eca2be1b
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: machiavelli:discourses -> prince
+  hash: 2287d556
+  verdict: supported
+  note: 'Fixed in this pass: the SEP does not ''contrast their conclusions''; the claim now quotes its
+    remark that he viewed The Prince as a companion to the Discourses.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: merleau-ponty:eye-mind -> cezanne
+  hash: 51ae7080
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: merleau-ponty:visible-invisible -> phenomenology-perception
+  hash: 274248ec
+  verdict: supported
+  note: 'Fixed in this pass: the SEP says he reformed the phenomenological method, not that he reworked
+    the earlier book.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:birth-of-tragedy -> greek-tragedy
+  hash: 372ac28e
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:birth-of-tragedy -> schopenhauer:wwr
+  hash: 6427e8f5
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:genealogy -> bge
+  hash: 581ab0e1
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:genealogy -> schopenhauer:wwr
+  hash: af8388f1
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:zarathustra -> gay-science
+  hash: 7797faa6
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: plato:crito -> apology
+  hash: a48ddde2
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: plato:phaedo -> crito
+  hash: 5cbe8db3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: rousseau:emile -> social-contract
+  hash: cd567e11
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: rousseau:social-contract -> inequality
+  hash: 73b5ef04
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: sartre:being-nothingness -> transcendence-ego
+  hash: fc28d1cc
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: sartre:transcendence-ego -> husserl:ideas-1
+  hash: f80bab2f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schelling:sti -> fichte:foundation
+  hash: aaa9fba5
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schopenhauer:fourfold-root -> kant:kant-cpr
+  hash: 387d039b
+  verdict: supported
+  note: 'Fixed in this pass: the SEP traces this claim to the Critique of Pure Reason, but the link pointed
+    to the Prolegomena; it now points to the Critique.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schopenhauer:wwr -> kant:kant-cpr
+  hash: 8735c8fc
+  verdict: supported
+  note: 'Fixed in this pass: the preface asks for ''the principal writings of Kant'', not the Critique
+    above all; the claim now says only that his criticisms cite the Critique by page (Book I, §15).'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schopenhauer:wwr -> plato:republic
+  hash: 130db4c2
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schopenhauer:wwr -> upanishads
+  hash: 0804df55
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: spinoza:ethics -> descartes:principles
+  hash: e98ecc86
+  verdict: supported
+  note: 'Fixed in this pass: ''Spinoza''s vocabulary of substance and attribute is Cartesian'' was not
+    in the sources; the claim now says only what the two syllabi assign.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: strauss:spinoza-critique -> spinoza:ttp
+  hash: 17a8410c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:lectures-kant -> kant:cj
+  hash: 6719aa78
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: aristotle:poetics -> rhetoric
+  hash: 1dd6e792
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: aristotle:politics -> ne
+  hash: 08857f8a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: aristotle:posterior-analytics -> prior-analytics
+  hash: 4ac79abb
+  verdict: supported
+  note: 'Fixed in this pass: UVM sets a short Posterior Analytics passage in week 1, so the claim now
+    says the Prior Analytics unit comes first, not that the Prior is read first.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:cinema-2 -> cinema-1
+  hash: cbfa6313
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:dissemination -> plato:phaedrus
+  hash: 461446eb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:limited-inc -> margins
+  hash: eb593e83
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:elisabeth -> meditations
+  hash: 59beb402
+  verdict: supported
+  note: 'Fixed in this pass: ''the dualism of the Meditations'' is not in the SEP passage; the claim now
+    quotes only what it says.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:essays-1637 -> discourse
+  hash: e7ec94cb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: descartes:passions -> elisabeth
+  hash: 843a3a95
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:natural-right -> foundation
+  hash: 7e8684da
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:new-presentation -> foundation
+  hash: deaf03a4
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:system-ethics -> foundation
+  hash: d0e1921a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:wl-1804 -> wl-1801
+  hash: 1681a0ab
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:archaeology -> order-of-things
+  hash: c69d42a3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:birth-biopolitics -> security-territory
+  hash: d113f894
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:care-self -> use-pleasure
+  hash: 543302c1
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:use-pleasure -> hs1
+  hash: 0936f22c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:what-is-enlightenment -> kant:enlightenment
+  hash: ba10035a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> kant:kant-cpr
+  hash: ac955083
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: hegel:science-of-logic -> phenomenology
+  hash: e941e042
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:dreyfus-being-in-world -> being-and-time
+  hash: b71e4948
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:introduction-to-metaphysics -> presocratics
+  hash: 597f24f9
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:kant-problem -> kant:kant-cpr
+  hash: 0716cb6c
+  verdict: unclear
+  note: The cited SEP bibliography entry (GA3) only gives the title; nothing in the entry says this book
+    is an interpretation of the Critique, so the claim can't be confirmed from the source as cited.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: heidegger:nietzsche-lectures -> nietzsche:will-to-power
+  hash: 1000866a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: jung:aion -> archetypes-cu
+  hash: e489117e
+  verdict: unclear
+  note: Neither Princeton volume description can be fetched, so the claim could not be re-read against
+    them.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: jung:symbols-transformation -> freud:interpretation-of-dreams
+  hash: f8b6f139
+  verdict: unclear
+  note: Hinkle's introduction supports the widening of libido beyond sexuality; the quoted 'first important
+    statement of his independent position' is from the Princeton page, which can't be fetched.
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: kant:metaphysics-of-morals -> groundwork
+  hash: bc3485bd
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: medieval-philosophy:averroes-incoherence -> medieval-philosophy:incoherence
+  hash: f1044408
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: medieval-philosophy:ockham -> medieval-philosophy:scotus
+  hash: c1a48916
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:antichrist -> genealogy
+  hash: 370296b3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:case-of-wagner -> birth-of-tragedy
+  hash: 8b9db463
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:ecce-homo -> twilight
+  hash: ba1e9c49
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:ecce-homo -> zarathustra
+  hash: bc9e95cb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:kaufmann-nietzsche -> genealogy
+  hash: dc4f6ba7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: nietzsche:will-to-power -> genealogy
+  hash: b953bdee
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: plato:sophist -> theaetetus
+  hash: 3f5e94dd
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: plato:timaeus -> republic
+  hash: 204b27b0
+  verdict: supported
+  note: 'Fixed in this pass: the SEP says ''some of the principal'' doctrines; the claim now quotes it.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: sartre:critique-dialectical -> being-nothingness
+  hash: efce6f0f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: sartre:imaginary -> imagination
+  hash: 485b7b9c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: schelling:of-the-i -> fichte:foundation
+  hash: 2bfc236c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: spinoza:ppc -> descartes:principles
+  hash: a59548fb
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: strauss:city-and-man -> aristotle:politics
+  hash: 3f156661
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: strauss:city-and-man -> plato:republic
+  hash: 154f327a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:between-past-future -> berlin:two-concepts
+  hash: 90103d7b
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''the best-known modern statement of the question'', which no source
+    says.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:human-condition -> heidegger:being-and-time
+  hash: 4e5f01e0
+  verdict: supported
+  note: 'Fixed in this pass: Wolin''s course reads Being and Time in its third session, not at the start.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:human-condition -> marx:capital-1
+  hash: 79f142bf
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: arendt:human-condition -> plato:republic
+  hash: 41c6923a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: bergson:creative-evolution -> kant:kant-cpr
+  hash: aea81b44
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: bergson:creative-evolution -> plato:timaeus
+  hash: 816347d8
+  verdict: supported
+  note: 'Fixed in this pass: Chapter IV cites the Timaeus phrase; ''turns on'' went beyond the text.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: bergson:time-and-free-will -> kant:kant-cpr
+  hash: f4791ad7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin:two-concepts -> hegel:philosophy-of-history
+  hash: 444efdbd
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin:two-concepts -> kant:groundwork
+  hash: 62cd5a5b
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: berlin:two-concepts -> rousseau:social-contract
+  hash: 63b0645f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> freud:three-essays
+  hash: 5e9ad581
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> marx:contribution-1859
+  hash: 07f12502
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> marx:value-price-profit
+  hash: bee38272
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:anti-oedipus -> nietzsche:genealogy
+  hash: 33d4976c
+  verdict: supported
+  note: 'Fixed in this pass: the fetchable course page recommends the Genealogy beforehand; that the course
+    assigns it in week 4 could not be confirmed, and the list''s survey records only Anti-Oedipus and
+    A Thousand Plateaus for it.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:bergsonism -> bergson:creative-evolution
+  hash: 1c825ae0
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:bergsonism -> bergson:time-and-free-will
+  hash: 1c825ae0
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition -> heidegger:being-and-time
+  hash: 4462f243
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition -> kants-critical-philosophy
+  hash: cc3de29c
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition -> plato:republic
+  hash: 96a3dfe2
+  verdict: supported
+  note: 'Fixed in this pass: the IEP gives DR 59–63 for the critique starting from Plato, and explains
+    the three-tiered system from the Logic of Sense, not DR 59–63.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: deleuze:nietzsche-and-philosophy -> hegel:phenomenology
+  hash: cc964398
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:grammatology -> heidegger:being-and-time
+  hash: 324f6ccc
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''the word all three 1967 books use'', which the SEP passage doesn''t
+    say; it does call deconstruction ''the most famous of Derrida''s terms''.'
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: derrida:grammatology -> rousseau:confessions
+  hash: abef6c9a
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:foundation -> descartes:discourse
+  hash: 629f0e96
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: fichte:foundation -> spinoza:ethics
+  hash: b0577ba7
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:discipline-punish -> nietzsche:genealogy
+  hash: '21131403'
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: foucault:hs1 -> nietzsche:will-to-power
+  hash: f8d1763f
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:beyond-pleasure -> plato:symposium
+  hash: fcbc0a93
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:beyond-pleasure -> schopenhauer:wwr
+  hash: '92517338'
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:civilization -> future-of-an-illusion
+  hash: d7b47651
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:three-essays -> interpretation-of-dreams
+  hash: 47032a94
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: hegel:phenomenology -> kant:kant-cpr
+  hash: 56b9e7c3
+  verdict: supported
+  checked: 2026-11
+  by: Claude (second AI check)
+- claim: freud:ego-and-id -> beyond-pleasure
+  hash: e4caf82e
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: jung:theory-psychoanalysis -> freud:interpretation-of-dreams
+  hash: fce04b75
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:phenomenology -> schelling:presentation
+  hash: e7bb5e7e
+  verdict: supported
+  note: 'Fixed in this pass: only the IEP is cited, so the claim no longer says ''the IEP and SEP''; ''identity
+    philosophy'' became the IEP''s own ''absolute indifference''.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:phenomenology -> stern-guide
+  hash: b44733ea
+  verdict: supported
+  note: 'Fixed in this pass: three cited syllabi list Stern''s guidebook, not two.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time -> aristotle:physics
+  hash: ddbf429c
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''Aristotle''s account of time is in Physics IV'', which the SEP
+    passage doesn''t say.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time -> blattner-guide
+  hash: 0e083480
+  verdict: supported
+  note: 'Fixed in this pass: Georgetown assigns the guide rather than recommending it; the claim now says
+    so.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time -> descartes:meditations
+  hash: 9b5ffb3f
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time -> husserl:logical-investigations
+  hash: c2a85b14
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time -> kierkegaard:repetition
+  hash: b2910bd3
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:origin-work-of-art -> being-and-time
+  hash: 9f0cf920
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hobbes:de-cive -> elements-law
+  hash: a2c57224
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hobbes:leviathan -> de-cive
+  hash: 09aeff68
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hobbes:leviathan -> machiavelli:prince
+  hash: 5b83cb3f
+  verdict: supported
+  note: 'Fixed in this pass: only Yale''s syllabus is cited, so Youngstown State was dropped; the claim
+    now says what the Yale schedule shows.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:first-enquiry -> descartes:meditations
+  hash: 60dde84c
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:first-enquiry -> locke:essay
+  hash: 1d45ad90
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:second-enquiry -> first-enquiry
+  hash: 7e883407
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:treatise -> first-enquiry
+  hash: 3889f840
+  verdict: supported
+  note: 'Fixed in this pass: dropped the unsourced ''Many readers take the Enquiry first and the Treatise
+    for depth''.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:treatise -> hobbes:elements-law
+  hash: b814c3ac
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:treatise -> locke:essay
+  hash: 0c5ef8e1
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:treatise -> spinoza:ethics
+  hash: c8550384
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: husserl:crisis -> cartesian-meditations
+  hash: 3c7e9c87
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: husserl:ideas-1 -> kant:kant-cpr
+  hash: 9573ff7b
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: husserl:ideas-1 -> logical-investigations
+  hash: 9431e975
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: jung:psychological-types -> kant:kant-cpr
+  hash: 73ed3d40
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: jung:psychological-types -> nietzsche:birth-of-tragedy
+  hash: acf1423f
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:groundwork -> rousseau:social-contract
+  hash: 2e050749
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:kant-cpr -> aristotle:categories
+  hash: 7d528788
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:kant-cpr -> descartes:meditations
+  hash: 7bc8be6a
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:kant-cpr -> gardner-cpr
+  hash: 5915fd48
+  verdict: supported
+  note: 'Fixed in this pass: two of the three syllabi are by the same instructor; the claim now says so,
+    and attributes ''read it alongside'' to Oregon''s requirement.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:kant-cpr -> locke:essay
+  hash: 9fad7b01
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:kant-cpr -> plato:republic
+  hash: fba81d8d
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:prolegomena -> hume:first-enquiry
+  hash: 9e708aae
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kierkegaard:either-or -> hegel:phenomenology
+  hash: b3b3fd24
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kierkegaard:sickness -> anxiety
+  hash: 01701e3f
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kierkegaard:sickness -> hegel:phenomenology
+  hash: 0a875313
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: locke:essay -> descartes:meditations
+  hash: 87fa98f1
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: locke:second-treatise -> hobbes:leviathan
+  hash: f133fcd1
+  verdict: supported
+  note: 'Fixed in this pass: only Yale''s syllabus is cited, so Florida was dropped; Yale reads the Second
+    Treatise in the same week as Leviathan.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:differend -> kant:cj
+  hash: 4f2104c3
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:inhuman -> kant:cj
+  hash: d71a8d07
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: machiavelli:prince -> plato:republic
+  hash: ae4847cd
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
