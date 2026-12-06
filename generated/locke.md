@@ -76,7 +76,7 @@ The state of nature, property, consent and the right to rebel: "sovereignty resi
 
 **Read first:**
 
-- *Leviathan* (from the [Thomas Hobbes list](hobbes.md)) — *context*. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies and Florida's course read Locke straight after Hobbes.
+- *Leviathan* (from the [Thomas Hobbes list](hobbes.md)) — *context*. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies reads the Second Treatise in the same week as Leviathan.
   - Stanford Encyclopedia of Philosophy, *"Locke's Political Philosophy"*, §1 Natural Law and Natural Rights [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
   - Directed Studies, Yale University, *Historical and Political Thought (Spring 2023)*, weeks 2–4 [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
 
@@ -133,7 +133,7 @@ graph TD
 **Builds on**
 
 - *Meditations on First Philosophy* (René Descartes) → *An Essay Concerning Human Understanding* — context. The SEP: "In writing An Essay Concerning Human Understanding Locke adopted Descartes' 'way of ideas'", though it is "transformed so as to become an organic part of Locke's philosophy".
-- *Leviathan* (Thomas Hobbes) → *Second Treatise of Government* — context. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies and Florida's course read Locke straight after Hobbes.
+- *Leviathan* (Thomas Hobbes) → *Second Treatise of Government* — context. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies reads the Second Treatise in the same week as Leviathan.
 
 **Who builds on John Locke**
 

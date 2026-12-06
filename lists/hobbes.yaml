@@ -173,8 +173,8 @@ works:
       - work: machiavelli:prince
         strength: context
         why: >
-          Yale's Directed Studies and Youngstown State's survey courses read Leviathan
-          straight after Machiavelli.
+          Yale's Directed Studies, which opens with The Prince, reads Leviathan in the same
+          week as Machiavelli's Discourses.
         sources:
           - source: syl-yale-ds-hp-2023
             locator: weeks 1–3

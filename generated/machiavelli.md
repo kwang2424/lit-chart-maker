@@ -144,7 +144,7 @@ graph TD
 
 **Who builds on Niccolò Machiavelli**
 
-- *The Prince* → *Leviathan* (Thomas Hobbes) — context. Yale's Directed Studies and Youngstown State's survey courses read Leviathan straight after Machiavelli.
+- *The Prince* → *Leviathan* (Thomas Hobbes) — context. Yale's Directed Studies, which opens with The Prince, reads Leviathan in the same week as Machiavelli's Discourses.
 - *The Prince* → *The Social Contract* (Jean-Jacques Rousseau) — context. Book III ch. 6, on monarchy: Machiavelli "professed to teach kings; but it was the people he really taught. His Prince is the book of Republicans."
 - *Discourses on Livy* → *Thoughts on Machiavelli* (Leo Strauss) — context. Yale's political theory exam list sets it among the readings on The Prince and The Discourses.
 - *The Prince* → *Thoughts on Machiavelli* (Leo Strauss) — context. A study of Machiavelli, in which he "pronounced Machiavelli's 'anti- theological ire' the source of modernity".

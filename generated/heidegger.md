@@ -77,7 +77,7 @@ The analysis of human existence (Dasein): being-in-the-world, care, death, authe
 
 - *Repetition: A Venture in Experimenting Psychology* (from the [Søren Kierkegaard list](kierkegaard.md)) — *context*. Taking over a received possibility of existence in an individual way: "Following Kierkegaard, Heidegger calls this process … 'repetition'".
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2.4.2 Guilt and Resoluteness [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
-- *Physics* (from the [Aristotle list](aristotle.md)) — *context*. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time"; Aristotle's account of time is in Physics IV.
+- *Physics* (from the [Aristotle list](aristotle.md)) — *context*. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time".
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2 Being and Time [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
 - *Meditations on First Philosophy* (from the [René Descartes list](descartes.md)) — *context*. It contrasts Dasein's being-in-the-world with "the Cartesian distinction between disembodied subjects and a spatially-extended material world"; a planned Part 2 was to examine the ontology of Descartes.
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2 Being and Time; §2.2.1 The World and Spatiality [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
@@ -85,7 +85,7 @@ The analysis of human existence (Dasein): being-in-the-world, care, death, authe
   - Internet Encyclopedia of Philosophy, *"Martin Heidegger (1889–1976)"*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
   - University of Oxford, Faculty of Philosophy, *Course Descriptions: Finals*, paper 113: Husserl's work 'serves to introduce one to phenomenology, the philosophical method later developed and refined by Heidegger' [teaching] ✓ checked by Claude (AI) in Course web page, accessed 2026-11; not yet reviewed by a person
   - Tracy Colony, Bard College Berlin, *PL318: The Thought of Martin Heidegger*, course description ("radicalization of Husserlian phenomenology") [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
-- *Heidegger's Being and Time: A Reader's Guide* — *context*. Two of the surveyed courses recommend a reader's guide to read alongside it.
+- *Heidegger's Being and Time: A Reader's Guide* — *context*. Two of the surveyed courses use it alongside the text; Georgetown assigns it, Windsor recommends it.
   - William Blattner, Georgetown University, *PHIL 521: Heidegger's Being and Time*, recommended texts [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
   - University of Windsor, *Phil 470/570: Recent German Philosophy: Heidegger's Being and Time (Fall 2015)*, secondary texts [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
 
@@ -329,7 +329,7 @@ graph TD
 **Builds on**
 
 - *Repetition: A Venture in Experimenting Psychology* (Søren Kierkegaard) → *Being and Time* — context. Taking over a received possibility of existence in an individual way: "Following Kierkegaard, Heidegger calls this process … 'repetition'".
-- *Physics* (Aristotle) → *Being and Time* — context. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time"; Aristotle's account of time is in Physics IV.
+- *Physics* (Aristotle) → *Being and Time* — context. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time".
 - *Meditations on First Philosophy* (René Descartes) → *Being and Time* — context. It contrasts Dasein's being-in-the-world with "the Cartesian distinction between disembodied subjects and a spatially-extended material world"; a planned Part 2 was to examine the ontology of Descartes.
 - *Logical Investigations* (Edmund Husserl) → *Being and Time* — context. Heidegger studied the Logical Investigations as a student and kept valuing it while he radically reinterpreted Husserl's phenomenology.
 - *Critique of Pure Reason* (Immanuel Kant) → *Kant and the Problem of Metaphysics* — helpful. It is an interpretation of the Critique of Pure Reason.

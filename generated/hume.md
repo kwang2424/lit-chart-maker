@@ -93,7 +93,7 @@ Book 1 (understanding), Book 2 (passions), Book 3 (morals). The deeper and more 
   - Stanford Encyclopedia of Philosophy, *"Thomas Hobbes"*, §6 Reception [scholarly] ✓ checked by Claude (AI) in SEP entry (revision of Mar 2025), accessed 2026-11; not yet reviewed by a person
 - *Ethics* (from the [Baruch Spinoza list](spinoza.md)) — *context*. In "Of the Immateriality of the Soul" Hume argues against "the atheism of Spinoza", "the doctrine of the simplicity of the universe, and the unity of that substance".
   - David Hume, *A Treatise of Human Nature*, Book 1, Part 4, Section 5 [author] ✓ checked by Claude (AI) in Project Gutenberg #4705; not yet reviewed by a person
-- *An Enquiry concerning Human Understanding* — *context*. Hume asked that the Enquiries "alone be regarded as containing his philosophical sentiments", calling the Treatise "that juvenile work, which the author never acknowledged". Many readers take the Enquiry first and the Treatise for depth.
+- *An Enquiry concerning Human Understanding* — *context*. Hume asked that the Enquiries "alone be regarded as containing his philosophical sentiments", calling the Treatise "that juvenile work, which the author never acknowledged".
   - David Hume, *"Advertisement" to Essays and Treatises on Several Subjects*, Advertisement [author] ✓ checked by Claude (AI) in Open Court ed., Project Gutenberg #4320; not yet reviewed by a person
 
 ### 3. An Abstract of a Book lately Published, entitled A Treatise of Human Nature (1740)
