@@ -1048,3 +1048,217 @@
   verdict: supported
   checked: 2026-12
   by: Claude (second AI check)
+- claim: marx:capital-1 -> contribution-1859
+  hash: 5f65e8cc
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: marx:capital-1 -> hegel:science-of-logic
+  hash: 16c55fff
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: marx:critique-hegel-right -> hegel:philosophy-of-right
+  hash: 997705b6
+  verdict: supported
+  note: The cited syllabus could not be fetched; the claim rests on the work's own title.
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: marx:german-ideology -> theses-feuerbach
+  hash: '96218088'
+  verdict: supported
+  note: 'Fixed in this pass: the SEP discusses the Theses together with The German Ideology but does not
+    say they were written as its groundwork.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: merleau-ponty:phenomenology-perception -> heidegger:being-and-time
+  hash: 0553ca1d
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: merleau-ponty:phenomenology-perception -> husserl:crisis
+  hash: dcffa00f
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: merleau-ponty:phenomenology-perception -> husserl:ideas-2
+  hash: 7baa1f95
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: merleau-ponty:phenomenology-perception -> sartre:being-nothingness
+  hash: fa789647
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:bge -> plato:republic
+  hash: 2a5b2634
+  verdict: supported
+  note: 'Fixed in this pass: the Preface calls its readers heirs of the struggle against the error; it
+    doesn''t call the book that struggle.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:birth-of-tragedy -> plato:symposium
+  hash: 1a915778
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:gay-science -> daybreak
+  hash: d3eceaf4
+  verdict: supported
+  note: 'Fixed in this pass: the SEP lists The Gay Science among the mature works after Daybreak, not
+    as the end of a middle period.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:genealogy -> human-all-too-human
+  hash: faf15c4c
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:genealogy -> zarathustra
+  hash: 9ab1baa6
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:twilight -> plato:phaedo
+  hash: dd9b4ac5
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:twilight -> plato:republic
+  hash: b040980d
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: plato:apology -> euthyphro
+  hash: 15da23af
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:inequality -> first-discourse
+  hash: f29177b8
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:inequality -> hobbes:leviathan
+  hash: a8ed4113
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:inequality -> locke:essay
+  hash: b623f492
+  verdict: supported
+  note: 'Fixed in this pass: the Essay reference now cites Locke''s text (IV.iii.18), whose wording is
+    ''no injustice'' where Rousseau''s translator has ''no injury''.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:social-contract -> aristotle:politics
+  hash: 5e0db930
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:social-contract -> hobbes:leviathan
+  hash: '75371491'
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:social-contract -> machiavelli:prince
+  hash: 43d7bf8a
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: rousseau:social-contract -> political-economy
+  hash: 884a4835
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: sartre:being-nothingness -> hegel:phenomenology
+  hash: '10924860'
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: sartre:being-nothingness -> heidegger:being-and-time
+  hash: e6132c6b
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''its account of nothingness answers Heidegger''s'', which the SEP
+    doesn''t say.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: schelling:freedom -> spinoza:ethics
+  hash: 0570bf59
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: schelling:sti -> spinoza:ethics
+  hash: f643d5f0
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: schopenhauer:wwr -> descartes:meditations
+  hash: cd74ce09
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: schopenhauer:wwr -> fichte:foundation
+  hash: 70a061d5
+  verdict: supported
+  note: 'Fixed in this pass: the first quote is from §5, not §7; locator and wording corrected.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: spinoza:ethics -> tie
+  hash: e1659e1d
+  verdict: supported
+  note: UW's first meeting sets Spinoza Reader pp. 3–6, which UCSD's syllabus identifies as the Emendation's
+    §§1–17.
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:natural-right -> hobbes:leviathan
+  hash: bed1afa7
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:natural-right -> locke:second-treatise
+  hash: a18081fb
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:natural-right -> plato:republic
+  hash: 201b6503
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:persecution -> spinoza:ttp
+  hash: 17e5f397
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: arendt:lectures-kant -> life-of-mind
+  hash: 192fe3b3
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: aristotle:politics -> plato:republic
+  hash: f8552cc3
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: bergson:creative-mind -> introduction-to-metaphysics
+  hash: e6424320
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: berlin:karl-marx -> marx:manifesto
+  hash: 1ac9738c
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:empiricism-subjectivity -> hume:treatise
+  hash: 2bdeef39
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:expressionism-spinoza -> spinoza:ethics
+  hash: f9f3a68d
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)

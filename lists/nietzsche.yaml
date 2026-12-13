@@ -280,7 +280,7 @@ works:
     after:
       - work: daybreak
         strength: context
-        why: The last book of his middle period, following straight on from Daybreak.
+        why: It followed Daybreak (1881); the SEP lists the two in sequence among his mature works.
         sources:
           - source: sep-nietzsche
             locator: "§1 Life and Works"
@@ -346,8 +346,9 @@ works:
         strength: context
         why: >
           The Preface calls "the most dangerous of errors hitherto" a "dogmatist error--
-          namely, Plato's invention of Pure Spirit and the Good in Itself", and the book
-          the struggle against it.
+          namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his
+          readers "the heirs of all the strength which the struggle against this error has
+          fostered".
         sources:
           - source: nietzsche-bge-text
             locator: "Preface"

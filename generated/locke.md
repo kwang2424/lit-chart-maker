@@ -140,7 +140,7 @@ graph TD
 - *An Essay Concerning Human Understanding* → *A Treatise of Human Nature* (David Hume) — context. It recasts Locke's terms: "Perhaps I rather restore the word, idea, to its original sense, from which Mr Locke had perverted it, in making it stand for all our perceptions."
 - *An Essay Concerning Human Understanding* → *An Enquiry concerning Human Understanding* (David Hume) — context. Its account of the idea of power answers Locke: "Mr. Locke, in his chapter of power, says that, finding from experience, that there are several new productions in nature…"
 - *An Essay Concerning Human Understanding* → *Critique of Pure Reason* (Immanuel Kant) — context. The Preface recalls the hope of settling metaphysics "by a kind of physiology of the human understanding—that of the celebrated Locke"; the Deduction thanks "the celebrated Locke for having first opened the way for this inquiry".
-- *An Essay Concerning Human Understanding* → *Discourse on the Origin of Inequality (Second Discourse)* (Jean-Jacques Rousseau) — context. Part II invokes "the axiom of the wise Locke, Where there is no property, there can be no injury", from the Essay (IV.iii.18).
+- *An Essay Concerning Human Understanding* → *Discourse on the Origin of Inequality (Second Discourse)* (Jean-Jacques Rousseau) — context. Part II invokes "the axiom of the wise Locke, Where there is no property, there can be no injury"; in the Essay (IV.iii.18) Locke writes "Where there is no property there is no injustice".
 - *Second Treatise of Government* → *Natural Right and History* (Leo Strauss) — context. The SEP: "Leo Strauss (1953), and many of his followers, take rights to be paramount, going so far as to portray Locke's position as essentially similar to that of Hobbes."
 
 ## Sources

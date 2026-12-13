@@ -168,7 +168,7 @@ Nietzsche wrote that with this book "I open my campaign against morality" (Ecce 
 
 **Read first:**
 
-- *Daybreak* — *context*. The last book of his middle period, following straight on from Daybreak.
+- *Daybreak* — *context*. It followed Daybreak (1881); the SEP lists the two in sequence among his mature works.
   - R. Lanier Anderson, *"Friedrich Nietzsche", Stanford Encyclopedia of Philosophy*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 11. Thus Spoke Zarathustra (1885)
@@ -211,7 +211,7 @@ Nietzsche told Jacob Burckhardt it says "the same things as my Zarathustra, but 
 
 **Read first:**
 
-- *Republic* (from the [Plato list](plato.md)) — *context*. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and the book the struggle against it.
+- *Republic* (from the [Plato list](plato.md)) — *context*. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his readers "the heirs of all the strength which the struggle against this error has fostered".
   - Friedrich Nietzsche, *Beyond Good and Evil (Zimmern trans.)*, Preface [author] ✓ checked by Claude (AI) in Zimmern trans., Project Gutenberg #4363; not yet reviewed by a person
 
 ### 14. On the Genealogy of Morality (1887)
@@ -374,7 +374,7 @@ graph TD
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *The Birth of Tragedy* — helpful. It is written in Schopenhauer's terms, which Nietzsche later regretted using ("Kantian and Schopenhauerian formulae").
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *Untimely Meditations* — context. The third essay, "Schopenhauer as Educator", holds Schopenhauer up as a model philosopher.
 - *Critique of Pure Reason* (Immanuel Kant) → *Daybreak* — context. The 1886 Preface argues that all philosophers, "including Kant himself", built "under the seductive influence of morality", quoting the Critique of Pure Reason's "majestic moral edifices".
-- *Republic* (Plato) → *Beyond Good and Evil* — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and the book the struggle against it.
+- *Republic* (Plato) → *Beyond Good and Evil* — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his readers "the heirs of all the strength which the struggle against this error has fostered".
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *On the Genealogy of Morality* — helpful. The Preface says that on "the value of morality" he was "almost alone with my great teacher Schopenhauer", and that the issue was the "un-egoistic" instincts of pity and self-denial which Schopenhauer had deified.
 - *Phaedo* (Plato) → *Twilight of the Idols* — context. "The Problem of Socrates" opens with Socrates' dying words ("I owe a cock to the god Æsculapius"), from the end of the Phaedo.
 - *Republic* (Plato) → *Twilight of the Idols* — context. "How the 'True World' Ultimately Became a Fable" begins from Plato: its first stage is "a paraphrase of the proposition 'I, Plato, am the truth.'"

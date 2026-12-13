@@ -113,7 +113,7 @@ The first statement of historical materialism. Part I is what courses assign.
 
 **Read first:**
 
-- *"Theses on Feuerbach"* — *context*. The Theses were written as the groundwork for it, and the SEP treats them together.
+- *"Theses on Feuerbach"* — *context*. The SEP's account of the early formulations of his theory of history takes the Theses (1845) together with The German Ideology (1845–46).
   - Jonathan Wolff and David Leopold, *"Karl Marx", Stanford Encyclopedia of Philosophy*, §2.2 Early Formulations [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 7. Economic and Philosophic Manuscripts of 1844 (1844)

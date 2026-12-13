@@ -139,7 +139,7 @@ works:
     after:
       - work: theses-feuerbach
         strength: context
-        why: The Theses were written as the groundwork for it, and the SEP treats them together.
+        why: The SEP's account of the early formulations of his theory of history takes the Theses (1845) together with The German Ideology (1845–46).
         sources:
           - source: sep-marx
             locator: "§2.2 Early Formulations"

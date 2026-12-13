@@ -154,8 +154,7 @@ works:
       - work: heidegger:being-and-time
         strength: context
         why: >
-          Its "human reality" is "his gloss on Heidegger's conception of Dasein", and its account
-          of nothingness answers Heidegger's.
+          Its "human reality" is "his gloss on Heidegger's conception of Dasein".
         sources:
           - source: sep-sartre
             locator: "§4.1 Negation and Freedom"

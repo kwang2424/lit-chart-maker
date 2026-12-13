@@ -232,7 +232,7 @@ graph TD
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *Encyclopaedia of the Philosophical Sciences (esp. Part I, the "Lesser Logic")* (G. W. F. Hegel) — context. The Logic credits Fichte: "To the philosophy of Fichte belongs the great merit of having called attention to the need of exhibiting the necessity of these categories and giving a genuine deduction of them."
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *Of the I as Principle of Philosophy* (F. W. J. Schelling) — helpful. Fichte's Wissenschaftslehre, "along with Kant's Critique of Judgment ... proved to be of decisive importance for Schelling's early philosophical career".
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *System of Transcendental Idealism* (F. W. J. Schelling) — helpful. With the Naturphilosophie it "wavers between a Spinozist and a Fichtean approach to the 'unconditioned'"; the SEP's Fichte here is the Wissenschaftslehre of 1794.
-- *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — context. §7 sets its starting point against "the idealism of Fichte", which "reduces the object to the effect of the subject", and calls Fichte's "philosophy of appearance" the one example of deriving the object from the subject.
+- *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — context. §5 rejects "the idealism of Fichte", which "reduces the object to the effect of the subject", and §7 calls Fichte's "philosophy of appearance" the one example of deriving the object from the subject.
 
 ## Sources
 
