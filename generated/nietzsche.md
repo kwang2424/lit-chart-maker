@@ -389,8 +389,8 @@ graph TD
 - *On the Genealogy of Morality* → *Discipline and Punish: The Birth of the Prison* (Michel Foucault) — context. Genealogy, "first deployed in Discipline and Punish", was meant to evoke Nietzsche's genealogy of morals.
 - *The Will to Power* → *The History of Sexuality, Vol. 1: The Will to Knowledge* (Michel Foucault) — context. Its French title, The Will to Knowledge, "is a reference to Nietzsche's Will to Power".
 - *The Will to Power* → *Nietzsche (lecture courses, 4 vols. in English)* (Martin Heidegger) — helpful. The first and third courses are "The Will to Power as Art" (1936–37) and "The Will to Power as Knowledge" (1939).
-- *Twilight of the Idols* → *Nietzsche (lecture courses, 4 vols. in English)* (Martin Heidegger) — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable is the short version of that overturning.
-- *Thus Spoke Zarathustra* → *Symbols of Transformation (first published as Psychology of the Unconscious)* (C. G. Jung) — context. Chapter III quotes Zarathustra and Nietzsche's poems at length; libido's demands, Jung writes, are what "Nietzsche's 'Zarathustra' teaches us this impressively".
+- *Twilight of the Idols* → *Nietzsche (lecture courses, 4 vols. in English)* (Martin Heidegger) — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable traces that history from its Platonic start ("I, Plato, am the truth").
+- *Thus Spoke Zarathustra* → *Symbols of Transformation (first published as Psychology of the Unconscious)* (C. G. Jung) — context. Chapter III appeals to Zarathustra: on what libido demands, Jung writes, "Nietzsche's 'Zarathustra' teaches us this impressively".
 - *The Birth of Tragedy* → *Psychological Types* (C. G. Jung) — context. Chapter III, "The Apollonian and the Dionysian", is a reading of Nietzsche's Birth of Tragedy as a study of types.
 - *Thus Spoke Zarathustra* → *Nietzsche's Zarathustra: Notes of the Seminar Given in 1934–1939* (C. G. Jung) — required. It is a running psychological commentary on Thus Spoke Zarathustra.
 

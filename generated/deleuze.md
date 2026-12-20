@@ -123,7 +123,7 @@ A short, dense survey of all three Critiques.
 
 **Read first:**
 
-- *Critique of Pure Reason* (from the [Immanuel Kant list](kant.md)) — *context*. It is a reading of Kant, and Deleuze's later work starts from this reading.
+- *Critique of Pure Reason* (from the [Immanuel Kant list](kant.md)) — *context*. It is a reading of Kant; the SEP says Deleuze attacks the "identitarian" tradition "first of all by means of a radicalized reading of Kant".
   - Daniel Smith, John Protevi, Daniela Voss, *"Gilles Deleuze", Stanford Encyclopedia of Philosophy*, §2 Deleuze's Readings of Other Philosophers [scholarly] ✓ checked by Claude (AI) in SEP online (2022 revision), accessed 2026-11; not yet reviewed by a person
 
 ### 8. Masochism: Coldness and Cruelty (1967)
@@ -179,9 +179,9 @@ On how meaning arises. Built from short "series"; draws on Lewis Carroll and the
 
 **Read first:**
 
-- *Republic* (from the [Plato list](plato.md)) — *context*. It attacks Plato's three-tiered system of Idea, copy and simulacrum (the appendix, LS 253–65).
+- *Republic* (from the [Plato list](plato.md)) — *context*. It attacks Plato's three-tiered system of Idea, copy and simulacrum (LS 253–65).
   - Internet Encyclopedia of Philosophy, *"Gilles Deleuze (1925–1995)"*, §4 Difference and Repetition [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
-- *Difference and Repetition* — *context*. His second major work of the late 1960s, continuing the philosophy of difference.
+- *Difference and Repetition* — *context*. The SEP calls it Deleuze's "second major work of the late 1960s", after Difference and Repetition.
   - Daniel Smith, John Protevi, Daniela Voss, *"Gilles Deleuze", Stanford Encyclopedia of Philosophy*, §3.2 Logic of Sense [scholarly] ✓ checked by Claude (AI) in SEP online (2022 revision), accessed 2026-11; not yet reviewed by a person
 
 ### 12. Gilles Deleuze's Difference and Repetition: A Critical Introduction and Guide (2004)
@@ -391,13 +391,13 @@ graph TD
 - *A Treatise of Human Nature* (David Hume) → *Empiricism and Subjectivity* — context. It is a study of Hume.
 - *Phenomenology of Spirit* (G. W. F. Hegel) → *Nietzsche and Philosophy* — context. It is written against Hegel: the SEP describes Deleuze's early books as trying to "accelerate however he could a departure from Hegel".
 - *On the Genealogy of Morality* (Friedrich Nietzsche) → *Nietzsche and Philosophy* — helpful. It reads the Genealogy's method and its "noble" forces as the core of Nietzsche's philosophy.
-- *Critique of Pure Reason* (Immanuel Kant) → *Kant's Critical Philosophy* — context. It is a reading of Kant, and Deleuze's later work starts from this reading.
+- *Critique of Pure Reason* (Immanuel Kant) → *Kant's Critical Philosophy* — context. It is a reading of Kant; the SEP says Deleuze attacks the "identitarian" tradition "first of all by means of a radicalized reading of Kant".
 - *Time and Free Will: An Essay on the Immediate Data of Consciousness* (Henri Bergson) → *Bergsonism* — context. It builds on arguments from Bergson's Creative Evolution and Time and Free Will.
 - *Creative Evolution* (Henri Bergson) → *Bergsonism* — context. It builds on arguments from Bergson's Creative Evolution and Time and Free Will.
 - *Ethics* (Baruch Spinoza) → *Expressionism in Philosophy: Spinoza* — context. It is a reading of Spinoza, whom Deleuze called the "prince" of philosophers.
 - *Being and Time* (Martin Heidegger) → *Difference and Repetition* — context. Its history of how difference was subordinated to identity runs "from Plato (DR 59-63) to Heidegger (DR 64-6)".
 - *Republic* (Plato) → *Difference and Repetition* — context. Its critique of identity starts from Plato (DR 59–63); the IEP explains it through Plato's three-tiered system of Idea, copy and simulacrum.
-- *Republic* (Plato) → *The Logic of Sense* — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (the appendix, LS 253–65).
+- *Republic* (Plato) → *The Logic of Sense* — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (LS 253–65).
 - *On the Genealogy of Morality* (Friedrich Nietzsche) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand.
 - *Preface to A Contribution to the Critique of Political Economy* (Karl Marx) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. Its central idea, "desiring-production", is a critique of both Marx and Freud. A Deleuze and Guattari course suggests reading Marx's 1859 Preface beforehand.
 - *Value, Price and Profit* (Karl Marx) → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* — context. The same course also suggests Marx's Value, Price and Profit as preparation.

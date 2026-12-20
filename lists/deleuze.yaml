@@ -152,7 +152,7 @@ works:
     after:
       - work: kant:kant-cpr
         strength: context
-        why: It is a reading of Kant, and Deleuze's later work starts from this reading.
+        why: It is a reading of Kant; the SEP says Deleuze attacks the "identitarian" tradition "first of all by means of a radicalized reading of Kant".
         sources:
           - source: sep-deleuze
             locator: "§2 Deleuze's Readings of Other Philosophers"
@@ -324,7 +324,7 @@ works:
         strength: context
         why: >
           It attacks Plato's three-tiered system of Idea, copy and simulacrum
-          (the appendix, LS 253–65).
+          (LS 253–65).
         sources:
           - source: iep-deleuze
             locator: "§4 Difference and Repetition"
@@ -332,7 +332,7 @@ works:
             checked_in: IEP online, accessed 2026-11
       - work: difference-and-repetition
         strength: context
-        why: His second major work of the late 1960s, continuing the philosophy of difference.
+        why: The SEP calls it Deleuze's "second major work of the late 1960s", after Difference and Repetition.
         sources:
           - source: sep-deleuze
             locator: "§3.2 Logic of Sense"

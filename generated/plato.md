@@ -249,7 +249,7 @@ graph TD
 - *Republic* → *Politics* (Aristotle) — context. It argues with Plato's Republic directly: "when Socrates, in Plato's Republic, says that a city is necessarily composed of four sorts of people, he speaks elegantly but not correctly".
 - *Timaeus* → *Creative Evolution* (Henri Bergson) — context. Chapter IV's account of the philosophy of Forms cites Plato's description of time as "a moving image of eternity" (Timaeus 37 D).
 - *Republic* → *Difference and Repetition* (Gilles Deleuze) — context. Its critique of identity starts from Plato (DR 59–63); the IEP explains it through Plato's three-tiered system of Idea, copy and simulacrum.
-- *Republic* → *The Logic of Sense* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (the appendix, LS 253–65).
+- *Republic* → *The Logic of Sense* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (LS 253–65).
 - *Phaedrus* → *Dissemination* (Jacques Derrida) — helpful. "Plato's Pharmacy" is a reading of the Phaedrus; Oregon's course teaches it as "Reading Plato with Derrida".
 - *Symposium* → *Beyond the Pleasure Principle* (Sigmund Freud) — context. To derive an instinct from the need to restore an earlier state, Freud turns to "the theory that Plato in his Symposium puts into the mouth of Aristophanes".
 - *Parmenides* → *Science of Logic* (G. W. F. Hegel) — context. In his lectures on the history of philosophy, the dialectic "familiar from the Phenomenology and the Logic, comes to fruition in Plato's dialogue Parmenides".

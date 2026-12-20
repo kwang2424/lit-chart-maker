@@ -97,7 +97,7 @@ The 1927 lecture course, published in 1975.
 
 **Read first:**
 
-- *Being and Time* — *context*. Courses on Being and Time read parts of it alongside; one calls it "highly recommended".
+- *Being and Time* — *context*. Courses on Being and Time read parts of it alongside; Georgetown's assigns it as a required text.
   - William Blattner, Georgetown University, *PHIL 521: Heidegger's Being and Time*, course description [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
   - Villanova University, *Philosophy 8220: Heidegger's Being and Time (Fall 2014)*, texts [teaching] ✓ checked by Claude (AI) in Course web page, accessed 2026-11; not yet reviewed by a person
 
@@ -212,7 +212,7 @@ His lecture courses on Nietzsche. PhilPapers calls them the "canonical reading o
 
 - *The Will to Power* (from the [Friedrich Nietzsche list](nietzsche.md)) — *helpful*. The first and third courses are "The Will to Power as Art" (1936–37) and "The Will to Power as Knowledge" (1939).
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, Bibliography (N1, N3) [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
-- *Twilight of the Idols* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable is the short version of that overturning.
+- *Twilight of the Idols* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable traces that history from its Platonic start ("I, Plato, am the truth").
   - PhilPapers (ed. Paul Catanu), *Friedrich Nietzsche: category summary and key works*, key works (Heidegger 1979) [scholarly] ✓ checked by Claude (AI) in PhilPapers category page, accessed 2026-11; not yet reviewed by a person
   - Friedrich Nietzsche, *Twilight of the Idols*, "How the True World Ultimately Became a Fable" [author] ✓ checked by Claude (AI) in Ludovici trans. (1911), Project Gutenberg #52263; not yet reviewed by a person
 
@@ -337,7 +337,7 @@ graph TD
 - *Sophist* (Plato) → *Plato's Sophist (lecture course, 1924–25)* — required. It is a lecture course on Plato's Sophist.
 - *Phenomenology of Spirit* (G. W. F. Hegel) → *Hegel's Phenomenology of Spirit (lecture course, 1930–31)* — required. It is a lecture course on Hegel's Phenomenology of Spirit.
 - *The Will to Power* (Friedrich Nietzsche) → *Nietzsche (lecture courses, 4 vols. in English)* — helpful. The first and third courses are "The Will to Power as Art" (1936–37) and "The Will to Power as Knowledge" (1939).
-- *Twilight of the Idols* (Friedrich Nietzsche) → *Nietzsche (lecture courses, 4 vols. in English)* — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable is the short version of that overturning.
+- *Twilight of the Idols* (Friedrich Nietzsche) → *Nietzsche (lecture courses, 4 vols. in English)* — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable traces that history from its Platonic start ("I, Plato, am the truth").
 
 **Who builds on Martin Heidegger**
 

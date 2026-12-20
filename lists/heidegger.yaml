@@ -201,7 +201,7 @@ works:
     after:
       - work: being-and-time
         strength: context
-        why: Courses on Being and Time read parts of it alongside; one calls it "highly recommended".
+        why: Courses on Being and Time read parts of it alongside; Georgetown's assigns it as a required text.
         sources:
           - source: syl-georgetown-blattner
             locator: course description
@@ -442,7 +442,8 @@ works:
         strength: context
         why: >
           It argues that Nietzsche "over-turns Platonism and completes Western metaphysics";
-          Twilight's "true world" fable is the short version of that overturning.
+          Twilight's "true world" fable traces that history from its Platonic start ("I,
+          Plato, am the truth").
         sources:
           - source: philpapers-nietzsche
             locator: key works (Heidegger 1979)

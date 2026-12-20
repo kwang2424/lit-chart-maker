@@ -1262,3 +1262,216 @@
   verdict: supported
   checked: 2026-12
   by: Claude (second AI check)
+- claim: deleuze:kants-critical-philosophy -> kant:kant-cpr
+  hash: 8e72f1d0
+  verdict: supported
+  note: 'Fixed in this pass: ''Deleuze''s later work starts from this reading'' went beyond the SEP; the
+    claim now quotes it.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:logic-of-sense -> difference-and-repetition
+  hash: ca44ce81
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''continuing the philosophy of difference'', which the cited passage
+    doesn''t say.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:logic-of-sense -> plato:republic
+  hash: 9d7190e4
+  verdict: supported
+  note: 'Fixed in this pass: the IEP gives the pages (LS 253–65) but doesn''t call them an appendix.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:massumi-guide -> thousand-plateaus
+  hash: 77efc7eb
+  verdict: supported
+  note: Neither cited text could be fetched; the claim rests on the guide's title, and the SEP describes
+    Capitalism and Schizophrenia as two volumes, Anti-Oedipus and A Thousand Plateaus.
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:the-fold -> leibniz
+  hash: '71919474'
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:what-is-philosophy -> thousand-plateaus
+  hash: 9d726b59
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: derrida:cogito-madness -> descartes:meditations
+  hash: c0197ec8
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: derrida:cogito-madness -> foucault:history-of-madness
+  hash: f4f00da9
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: fichte:critique-revelation -> kant:cprr
+  hash: 2f08694b
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: foucault:history-of-madness -> nietzsche:birth-of-tragedy
+  hash: 95cb94c2
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: foucault:order-of-things -> kant:kant-cpr
+  hash: 1960a848
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: foucault:society-defended -> hs1
+  hash: 7f82bb2d
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> aristotle:metaphysics
+  hash: 5c4a407d
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> descartes:discourse
+  hash: 856f2593
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> fichte:foundation
+  hash: c3f7b4b7
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> science-of-logic
+  hash: 0fb512fd
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:encyclopaedia -> spinoza:ethics
+  hash: 6f1706ee
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:philosophy-of-right -> encyclopaedia
+  hash: c7b1cade
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:philosophy-of-right -> kant:metaphysics-of-morals
+  hash: 786ae718
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:philosophy-of-right -> rousseau:social-contract
+  hash: 2dd3b2c1
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:science-of-logic -> plato:parmenides
+  hash: 6e353153
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:basic-problems -> being-and-time
+  hash: 1289db85
+  verdict: supported
+  note: 'Fixed in this pass: the Villanova page with the ''highly recommended'' quote can''t be fetched;
+    the claim now rests on Georgetown''s required-texts list.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:nietzsche-lectures -> nietzsche:twilight
+  hash: e141af3d
+  verdict: supported
+  note: 'Fixed in this pass: ''the short version of that overturning'' was interpretation; the claim now
+    says only what Twilight''s text shows.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hobbes:de-homine -> de-corpore
+  hash: f7f9b781
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:dialogues -> first-enquiry
+  hash: fd8bd8df
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hume:dissertation-passions -> treatise
+  hash: 58c4971a
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: jung:symbols-transformation -> nietzsche:zarathustra
+  hash: 01763996
+  verdict: supported
+  note: 'Fixed in this pass: Chapter III mentions Zarathustra once; it doesn''t quote it or the poems
+    at length.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:cj -> cprr
+  hash: 2b31c805
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kant:cj -> kant-cpr
+  hash: a0fbffec
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kierkegaard:fragments -> plato:meno
+  hash: 33b76129
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kierkegaard:practice -> sickness
+  hash: 05b900c6
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: kierkegaard:stages -> either-or
+  hash: 229fcc10
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:discourse-figure -> freud:interpretation-of-dreams
+  hash: d08b2f4e
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:discourse-figure -> merleau-ponty:phenomenology-perception
+  hash: 9f132b49
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:libidinal-economy -> deleuze:anti-oedipus
+  hash: b2c2a270
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:libidinal-economy -> marx:capital-1
+  hash: 119bec55
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:phenomenology -> husserl:ideas-1
+  hash: 812ee561
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: lyotard:phenomenology -> merleau-ponty:phenomenology-perception
+  hash: ba231cec
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: medieval-literature:inferno -> medieval-literature:vita-nuova
+  hash: 1e481179
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: medieval-literature:troilus -> medieval-philosophy:consolation
+  hash: c76dd5cf
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
