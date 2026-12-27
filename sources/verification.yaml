@@ -1103,13 +1103,6 @@
   verdict: supported
   checked: 2026-12
   by: Claude (second AI check)
-- claim: nietzsche:gay-science -> daybreak
-  hash: d3eceaf4
-  verdict: supported
-  note: 'Fixed in this pass: the SEP lists The Gay Science among the mature works after Daybreak, not
-    as the end of a middle period.'
-  checked: 2026-12
-  by: Claude (second AI check)
 - claim: nietzsche:genealogy -> human-all-too-human
   hash: faf15c4c
   verdict: supported
@@ -1473,5 +1466,225 @@
 - claim: medieval-literature:troilus -> medieval-philosophy:consolation
   hash: c76dd5cf
   verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: medieval-philosophy:decisive-treatise -> medieval-philosophy:incoherence
+  hash: 7121bc1f
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: medieval-philosophy:proslogion -> medieval-philosophy:augustine-free-choice
+  hash: 6ed051ef
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: medieval-philosophy:summa-theologiae -> medieval-philosophy:avicenna-healing
+  hash: 83eb1bca
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: merleau-ponty:signs -> sartre:what-is-literature
+  hash: 119a72a9
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:antichrist -> gospels
+  hash: a6a43bbb
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:antichrist -> kant:groundwork
+  hash: a27b3d49
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:daybreak -> human-all-too-human
+  hash: e1101f40
+  verdict: supported
+  note: 'Fixed in this pass: the SEP''s ''critique of morality and its psychology'' describes Daybreak,
+    not both books; the claim now quotes it for Daybreak alone.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:daybreak -> kant:kant-cpr
+  hash: d9fa6dbb
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:untimely -> schopenhauer:wwr
+  hash: 0787a08c
+  verdict: supported
+  note: 'Fixed in this pass: ''a model philosopher'' went beyond the source; the translator''s introduction
+    quotes Nietzsche calling it really about ''Nietzsche as educator''.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: plato:sophist -> parmenides
+  hash: 4e355936
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: schelling:ideas-nature -> kant:cj
+  hash: '72331986'
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: schopenhauer:will-in-nature -> wwr
+  hash: '98385254'
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: spinoza:letters -> ethics
+  hash: 74df39e9
+  verdict: supported
+  note: 'Fixed in this pass: the syllabus shows letters with Parts I and II only, not each Part.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: spinoza:political-treatise -> ttp
+  hash: de0c0a7c
+  verdict: supported
+  note: 'Fixed in this pass: only one surveyed course (Duke) reads it.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: spinoza:ttp -> hobbes:leviathan
+  hash: d3742b77
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:philosophy-hobbes -> hobbes:leviathan
+  hash: 55d8c8cf
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:thoughts-machiavelli -> machiavelli:discourses
+  hash: c8e0fd45
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: strauss:thoughts-machiavelli -> machiavelli:prince
+  hash: 1bf44caa
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: arendt:love-augustine (tip 1)
+  hash: dd56e428
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: arendt:origins (tip 1)
+  hash: 6235bf63
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: aristotle:barnes-vsi (tip 1)
+  hash: 50a29c93
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: aristotle:ne (tip 1)
+  hash: 9c091add
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: berlin:karl-marx (tip 1)
+  hash: 25a83ebd
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: berlin:liberty (tip 1)
+  hash: 8672829c
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: berlin:proper-study (tip 1)
+  hash: 6eb975ce
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:difference-and-repetition (tip 1)
+  hash: 33c03b2a
+  verdict: supported
+  note: 'Fixed in this pass: dropped ''Some readers start there'', which neither source says.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:massumi-guide (tip 1)
+  hash: bd7fef46
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:rajchman-connections (tip 1)
+  hash: 5590d644
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: deleuze:thousand-plateaus (tip 1)
+  hash: 797ef400
+  verdict: unclear
+  note: The cited Authors' Note has no fetchable copy, so the quote could not be re-read.
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: derrida:grammatology (tip 1)
+  hash: 74d1f7f1
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: descartes:discourse (tip 1)
+  hash: 8c4c38cf
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: descartes:principles (tip 1)
+  hash: 12f49730
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: fichte:vocation (tip 1)
+  hash: 1c8edece
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: freud:interpretation-of-dreams (tip 1)
+  hash: 6dca485f
+  verdict: supported
+  note: 'Fixed in this pass: ''masterpiece'' is not the IEP''s word.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: freud:introductory-lectures (tip 1)
+  hash: 9ba5af0c
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:houlgate-intro (tip 1)
+  hash: ad4c6a1c
+  verdict: supported
+  note: 'Fixed in this pass: no SEP bibliography is cited, and Oregon lists it among commentaries on Hegel
+    generally, not as background to the Phenomenology.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:phenomenology (tip 1)
+  hash: a2ef97fc
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: hegel:philosophy-of-history (tip 1)
+  hash: af56ca32
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time (tip 1)
+  hash: 72024fe9
+  verdict: supported
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: heidegger:being-and-time (tip 2)
+  hash: '68698443'
+  verdict: supported
+  note: 'Fixed in this pass: ''original'' is not in the syllabus; the claim now quotes its ''decidedly
+    inferior''.'
+  checked: 2026-12
+  by: Claude (second AI check)
+- claim: nietzsche:gay-science -> daybreak
+  hash: 207187a2
+  verdict: supported
+  note: 'Fixed again in this pass: week 6 wrongly said the SEP lists both among his mature works; the
+    SEP groups Human, All Too Human, Daybreak and The Gay Science as ''middle period'' works.'
   checked: 2026-12
   by: Claude (second AI check)

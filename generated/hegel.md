@@ -51,7 +51,7 @@ An overview of the whole philosophy. Good before or instead of the primary texts
 
 **Reading tips:**
 
-- Recommended as background reading in two surveyed courses and listed in the SEP bibliography.
+- Two surveyed courses list it among their recommended commentaries on Hegel.
   - Rocío Zambrana, University of Oregon, *PHIL 453/553: Hegel's Phenomenology of Spirit (Spring 2019)*, recommended reading [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
   - McGill University, *PHIL 460: Hegel's Phenomenology of Spirit (Winter 2012)*, recommended reading [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
 

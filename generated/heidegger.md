@@ -70,7 +70,7 @@ The analysis of human existence (Dasein): being-in-the-world, care, death, authe
 
 - It is unfinished: the published text covers the analysis of Dasein and a preliminary account of time, but not the planned later parts.
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2.8 The Unfinished Project of Being and Time [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
-- Translations differ a lot. One Being and Time course tells students to use Macquarrie & Robinson and not Stambaugh's original translation.
+- Translations differ a lot. One Being and Time course tells students to use Macquarrie & Robinson and not Stambaugh's, which it calls "decidedly inferior".
   - William Blattner, Georgetown University, *PHIL 521: Heidegger's Being and Time*, required texts [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
 
 **Read first:**

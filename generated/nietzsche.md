@@ -132,7 +132,7 @@ Four essays. "On the Uses and Disadvantages of History for Life" and "Schopenhau
 
 **Read first:**
 
-- *The World as Will and Representation, vol. 1* (from the [Arthur Schopenhauer list](schopenhauer.md)) — *context*. The third essay, "Schopenhauer as Educator", holds Schopenhauer up as a model philosopher.
+- *The World as Will and Representation, vol. 1* (from the [Arthur Schopenhauer list](schopenhauer.md)) — *context*. The third essay, "Schopenhauer as Educator", presents Schopenhauer as an educator; Nietzsche later said it was really about "Nietzsche as educator".
   - Friedrich Nietzsche, *"Schopenhauer as Educator" (Untimely Meditations III)*, whole essay [author] ✓ checked by Claude (AI) in Collins trans. (Thoughts out of Season II), Project Gutenberg #38226; not yet reviewed by a person
 
 ### 8. Human, All Too Human (1878)
@@ -155,7 +155,7 @@ Nietzsche wrote that with this book "I open my campaign against morality" (Ecce 
 
 - *Critique of Pure Reason* (from the [Immanuel Kant list](kant.md)) — *context*. The 1886 Preface argues that all philosophers, "including Kant himself", built "under the seductive influence of morality", quoting the Critique of Pure Reason's "majestic moral edifices".
   - Friedrich Nietzsche, *The Dawn of Day (Daybreak), Kennedy trans. (1911)*, Preface §3 [author] ✓ checked by Claude (AI) in Kennedy trans. (1911), Project Gutenberg #39955; not yet reviewed by a person
-- *Human, All Too Human* — *context*. Both belong to his aphoristic "middle period" (Human, All Too Human, Daybreak, The Gay Science), a critique of morality and its psychology.
+- *Human, All Too Human* — *context*. The SEP groups both, with The Gay Science, as his "middle period" works; Daybreak "collected critical observations on morality and its underlying psychology".
   - R. Lanier Anderson, *"Friedrich Nietzsche", Stanford Encyclopedia of Philosophy*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 10. The Gay Science (1882)
@@ -168,7 +168,7 @@ Nietzsche wrote that with this book "I open my campaign against morality" (Ecce 
 
 **Read first:**
 
-- *Daybreak* — *context*. It followed Daybreak (1881); the SEP lists the two in sequence among his mature works.
+- *Daybreak* — *context*. It followed Daybreak (1881); the SEP groups Human, All Too Human, Daybreak and The Gay Science as his "middle period" works.
   - R. Lanier Anderson, *"Friedrich Nietzsche", Stanford Encyclopedia of Philosophy*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 11. Thus Spoke Zarathustra (1885)
@@ -372,7 +372,7 @@ graph TD
 
 - *Symposium* (Plato) → *The Birth of Tragedy* — context. Its picture of Socrates draws on Plato: it recalls him leaving "the symposium at break of day" and makes "the dying Socrates" the new Greek ideal.
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *The Birth of Tragedy* — helpful. It is written in Schopenhauer's terms, which Nietzsche later regretted using ("Kantian and Schopenhauerian formulae").
-- *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *Untimely Meditations* — context. The third essay, "Schopenhauer as Educator", holds Schopenhauer up as a model philosopher.
+- *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *Untimely Meditations* — context. The third essay, "Schopenhauer as Educator", presents Schopenhauer as an educator; Nietzsche later said it was really about "Nietzsche as educator".
 - *Critique of Pure Reason* (Immanuel Kant) → *Daybreak* — context. The 1886 Preface argues that all philosophers, "including Kant himself", built "under the seductive influence of morality", quoting the Critique of Pure Reason's "majestic moral edifices".
 - *Republic* (Plato) → *Beyond Good and Evil* — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his readers "the heirs of all the strength which the struggle against this error has fostered".
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *On the Genealogy of Morality* — helpful. The Preface says that on "the value of morality" he was "almost alone with my great teacher Schopenhauer", and that the issue was the "un-egoistic" instincts of pity and self-denial which Schopenhauer had deified.

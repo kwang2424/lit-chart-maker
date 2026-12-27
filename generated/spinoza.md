@@ -118,7 +118,7 @@ His correspondence answers objections to the Ethics; read the relevant letters a
 
 **Read first:**
 
-- *Ethics* — *context*. One course assigns selected letters with each Part of the Ethics.
+- *Ethics* — *context*. One course assigns selected letters with Parts I and II of the Ethics.
   - UC San Diego, *PHIL 201A: Core Course in History of Philosophy: Spinoza's Ethics (Spring 2011)*, Meetings 1 and 3 [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
 
 ### 6. Short Treatise on God, Man and His Well-Being (1660)
@@ -135,7 +135,7 @@ Unfinished at his death.
 
 **Read first:**
 
-- *Theological-Political Treatise* — *context*. Courses that read it take it after the Theological-Political Treatise.
+- *Theological-Political Treatise* — *context*. The one surveyed course that reads it (Duke) takes it the week after the Theological-Political Treatise.
   - Kenneth Surin, Duke University, *LIT 284: Descartes, Spinoza, and Leibniz (Fall 2001)*, schedule [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
 
 ### 8. Behind the Geometrical Method: A Reading of Spinoza's Ethics (1988)

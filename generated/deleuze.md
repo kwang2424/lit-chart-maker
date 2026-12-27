@@ -142,7 +142,7 @@ His major solo work, and the hardest book on this list. Go slowly.
 
 **Reading tips:**
 
-- Chapter 3, "The Image of Thought", is the turning point from his readings of other philosophers to his own philosophy. Some readers start there, and at least one university course is built around it.
+- Chapter 3, "The Image of Thought", is the turning point from his readings of other philosophers to his own philosophy, and at least one university course is built around it.
   - Emma Ingala Gómez, Universidad Complutense de Madrid, *Current Approaches in Philosophy I: Deleuze (2015–16)*, course description [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
   - Daniel Smith, John Protevi, Daniela Voss, *"Gilles Deleuze", Stanford Encyclopedia of Philosophy*, §3.1 Difference and Repetition [scholarly] ✓ checked by Claude (AI) in SEP online (2022 revision), accessed 2026-11; not yet reviewed by a person
 

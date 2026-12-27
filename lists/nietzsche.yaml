@@ -213,7 +213,7 @@ works:
     after:
       - work: schopenhauer:wwr
         strength: context
-        why: The third essay, "Schopenhauer as Educator", holds Schopenhauer up as a model philosopher.
+        why: The third essay, "Schopenhauer as Educator", presents Schopenhauer as an educator; Nietzsche later said it was really about "Nietzsche as educator".
         sources:
           - source: nietzsche-untimely-schopenhauer
             locator: whole essay
@@ -258,8 +258,8 @@ works:
       - work: human-all-too-human
         strength: context
         why: >
-          Both belong to his aphoristic "middle period" (Human, All Too Human,
-          Daybreak, The Gay Science), a critique of morality and its psychology.
+          The SEP groups both, with The Gay Science, as his "middle period" works; Daybreak
+          "collected critical observations on morality and its underlying psychology".
         sources:
           - source: sep-nietzsche
             locator: "§1 Life and Works"
@@ -280,7 +280,7 @@ works:
     after:
       - work: daybreak
         strength: context
-        why: It followed Daybreak (1881); the SEP lists the two in sequence among his mature works.
+        why: It followed Daybreak (1881); the SEP groups Human, All Too Human, Daybreak and The Gay Science as his "middle period" works.
         sources:
           - source: sep-nietzsche
             locator: "§1 Life and Works"
