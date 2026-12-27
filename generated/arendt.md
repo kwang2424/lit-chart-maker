@@ -83,7 +83,7 @@ Labor, work and action, the three activities of the vita activa.
 
 **Read first:**
 
-- *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course opens with Being and Time.
+- *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course reads Being and Time in its third session, "Arendt and Heidegger I".
   - Internet Encyclopedia of Philosophy, *"Hannah Arendt (1906–1975)"*, §1 Chronology of Life and Works [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
   - Richard Wolin, CUNY Graduate Center, *The Political Thought of Hannah Arendt (Spring 2020)*, schedule (Feb. 10, Arendt and Heidegger I) [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
 - *Capital, Volume 1* (from the [Karl Marx list](marx.md)) — *context*. She is "highly critical of Marx's elevation of animal laborans" to the highest end of human life.
@@ -99,7 +99,7 @@ Essays including "What Is Freedom?", "The Crisis in Culture" and "Truth and Poli
 
 **Read first:**
 
-- *"Two Concepts of Liberty"* (from the [Isaiah Berlin list](berlin.md)) — *context*. MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's "Two Concepts of Liberty" (1958), the best-known modern statement of the question.
+- *"Two Concepts of Liberty"* (from the [Isaiah Berlin list](berlin.md)) — *context*. MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's "Two Concepts of Liberty" (1958).
   - Alice MacLachlan, *PHIL 6150: History of Continental Philosophy (Hannah Arendt)*, schedule, 21/10 ("Freedom") [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
 
 ### 5. Eichmann in Jerusalem: A Report on the Banality of Evil (1963)
@@ -192,10 +192,10 @@ graph TD
 
 **Builds on**
 
-- *Being and Time* (Martin Heidegger) → *The Human Condition* — context. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course opens with Being and Time.
+- *Being and Time* (Martin Heidegger) → *The Human Condition* — context. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course reads Being and Time in its third session, "Arendt and Heidegger I".
 - *Capital, Volume 1* (Karl Marx) → *The Human Condition* — context. She is "highly critical of Marx's elevation of animal laborans" to the highest end of human life.
 - *Republic* (Plato) → *The Human Condition* — context. It argues against the tradition in which "Platonism, Stoicism and Christianity elevated the sphere of contemplation above the sphere of action".
-- *"Two Concepts of Liberty"* (Isaiah Berlin) → *Between Past and Future: Eight Exercises in Political Thought* — context. MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's "Two Concepts of Liberty" (1958), the best-known modern statement of the question.
+- *"Two Concepts of Liberty"* (Isaiah Berlin) → *Between Past and Future: Eight Exercises in Political Thought* — context. MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's "Two Concepts of Liberty" (1958).
 - *Critique of the Power of Judgment* (Immanuel Kant) → *Lectures on Kant's Political Philosophy* — helpful. She "based her theory of political judgment on Kant's aesthetics in his Critique of Judgment, which she claimed contained Kant's unwritten political philosophy".
 
 ## Sources

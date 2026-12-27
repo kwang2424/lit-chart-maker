@@ -162,7 +162,7 @@ Plato's account of the cosmos and its making.
 
 **Read first:**
 
-- *Republic* — *helpful*. It opens with a reminder of the principal ethical and political doctrines of the Republic.
+- *Republic* — *helpful*. It opens with a reminder of "some of the principal ethical and political doctrines" of the Republic.
   - Richard Kraut, *"Plato", Stanford Encyclopedia of Philosophy*, §11 The historical Socrates: early, middle, and late dialogues [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 11. Parmenides
@@ -247,9 +247,9 @@ graph TD
 
 - *Republic* → *The Human Condition* (Hannah Arendt) — context. It argues against the tradition in which "Platonism, Stoicism and Christianity elevated the sphere of contemplation above the sphere of action".
 - *Republic* → *Politics* (Aristotle) — context. It argues with Plato's Republic directly: "when Socrates, in Plato's Republic, says that a city is necessarily composed of four sorts of people, he speaks elegantly but not correctly".
-- *Timaeus* → *Creative Evolution* (Henri Bergson) — context. Chapter IV's history of the philosophy of Forms turns on Plato's account of time as "a moving image of eternity" (Timaeus 37 D).
-- *Republic* → *Difference and Repetition* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (DR 59–63).
-- *Republic* → *The Logic of Sense* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (the appendix, LS 253–65).
+- *Timaeus* → *Creative Evolution* (Henri Bergson) — context. Chapter IV's account of the philosophy of Forms cites Plato's description of time as "a moving image of eternity" (Timaeus 37 D).
+- *Republic* → *Difference and Repetition* (Gilles Deleuze) — context. Its critique of identity starts from Plato (DR 59–63); the IEP explains it through Plato's three-tiered system of Idea, copy and simulacrum.
+- *Republic* → *The Logic of Sense* (Gilles Deleuze) — context. It attacks Plato's three-tiered system of Idea, copy and simulacrum (LS 253–65).
 - *Phaedrus* → *Dissemination* (Jacques Derrida) — helpful. "Plato's Pharmacy" is a reading of the Phaedrus; Oregon's course teaches it as "Reading Plato with Derrida".
 - *Symposium* → *Beyond the Pleasure Principle* (Sigmund Freud) — context. To derive an instinct from the need to restore an earlier state, Freud turns to "the theory that Plato in his Symposium puts into the mouth of Aristophanes".
 - *Parmenides* → *Science of Logic* (G. W. F. Hegel) — context. In his lectures on the history of philosophy, the dialectic "familiar from the Phenomenology and the Logic, comes to fruition in Plato's dialogue Parmenides".
@@ -258,7 +258,7 @@ graph TD
 - *Meno* → *Philosophical Fragments* (Søren Kierkegaard) — context. It begins from "the Socratic view (understood very much in terms of Plato's Socrates)" that the truth can be found through "recollection", and seeks an alternative to it.
 - *Republic* → *The Prince* (Niccolò Machiavelli) — context. The SEP: "Machiavelli's critique of utopian philosophical schemes (such as those of Plato) challenges an entire tradition of political philosophy".
 - *Symposium* → *The Birth of Tragedy* (Friedrich Nietzsche) — context. Its picture of Socrates draws on Plato: it recalls him leaving "the symposium at break of day" and makes "the dying Socrates" the new Greek ideal.
-- *Republic* → *Beyond Good and Evil* (Friedrich Nietzsche) — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and the book the struggle against it.
+- *Republic* → *Beyond Good and Evil* (Friedrich Nietzsche) — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his readers "the heirs of all the strength which the struggle against this error has fostered".
 - *Phaedo* → *Twilight of the Idols* (Friedrich Nietzsche) — context. "The Problem of Socrates" opens with Socrates' dying words ("I owe a cock to the god Æsculapius"), from the end of the Phaedo.
 - *Republic* → *Twilight of the Idols* (Friedrich Nietzsche) — context. "How the 'True World' Ultimately Became a Fable" begins from Plato: its first stage is "a paraphrase of the proposition 'I, Plato, am the truth.'"
 - *Republic* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — helpful. A reader who "has lingered in the school of the divine Plato" will be "so much the better prepared".

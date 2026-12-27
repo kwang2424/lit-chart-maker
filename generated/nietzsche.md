@@ -132,7 +132,7 @@ Four essays. "On the Uses and Disadvantages of History for Life" and "Schopenhau
 
 **Read first:**
 
-- *The World as Will and Representation, vol. 1* (from the [Arthur Schopenhauer list](schopenhauer.md)) — *context*. The third essay, "Schopenhauer as Educator", holds Schopenhauer up as a model philosopher.
+- *The World as Will and Representation, vol. 1* (from the [Arthur Schopenhauer list](schopenhauer.md)) — *context*. The third essay, "Schopenhauer as Educator", presents Schopenhauer as an educator; Nietzsche later said it was really about "Nietzsche as educator".
   - Friedrich Nietzsche, *"Schopenhauer as Educator" (Untimely Meditations III)*, whole essay [author] ✓ checked by Claude (AI) in Collins trans. (Thoughts out of Season II), Project Gutenberg #38226; not yet reviewed by a person
 
 ### 8. Human, All Too Human (1878)
@@ -155,7 +155,7 @@ Nietzsche wrote that with this book "I open my campaign against morality" (Ecce 
 
 - *Critique of Pure Reason* (from the [Immanuel Kant list](kant.md)) — *context*. The 1886 Preface argues that all philosophers, "including Kant himself", built "under the seductive influence of morality", quoting the Critique of Pure Reason's "majestic moral edifices".
   - Friedrich Nietzsche, *The Dawn of Day (Daybreak), Kennedy trans. (1911)*, Preface §3 [author] ✓ checked by Claude (AI) in Kennedy trans. (1911), Project Gutenberg #39955; not yet reviewed by a person
-- *Human, All Too Human* — *context*. Both belong to his aphoristic "middle period" (Human, All Too Human, Daybreak, The Gay Science), a critique of morality and its psychology.
+- *Human, All Too Human* — *context*. The SEP groups both, with The Gay Science, as his "middle period" works; Daybreak "collected critical observations on morality and its underlying psychology".
   - R. Lanier Anderson, *"Friedrich Nietzsche", Stanford Encyclopedia of Philosophy*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 10. The Gay Science (1882)
@@ -168,7 +168,7 @@ Nietzsche wrote that with this book "I open my campaign against morality" (Ecce 
 
 **Read first:**
 
-- *Daybreak* — *context*. The last book of his middle period, following straight on from Daybreak.
+- *Daybreak* — *context*. It followed Daybreak (1881); the SEP groups Human, All Too Human, Daybreak and The Gay Science as his "middle period" works.
   - R. Lanier Anderson, *"Friedrich Nietzsche", Stanford Encyclopedia of Philosophy*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 11. Thus Spoke Zarathustra (1885)
@@ -211,7 +211,7 @@ Nietzsche told Jacob Burckhardt it says "the same things as my Zarathustra, but 
 
 **Read first:**
 
-- *Republic* (from the [Plato list](plato.md)) — *context*. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and the book the struggle against it.
+- *Republic* (from the [Plato list](plato.md)) — *context*. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his readers "the heirs of all the strength which the struggle against this error has fostered".
   - Friedrich Nietzsche, *Beyond Good and Evil (Zimmern trans.)*, Preface [author] ✓ checked by Claude (AI) in Zimmern trans., Project Gutenberg #4363; not yet reviewed by a person
 
 ### 14. On the Genealogy of Morality (1887)
@@ -372,9 +372,9 @@ graph TD
 
 - *Symposium* (Plato) → *The Birth of Tragedy* — context. Its picture of Socrates draws on Plato: it recalls him leaving "the symposium at break of day" and makes "the dying Socrates" the new Greek ideal.
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *The Birth of Tragedy* — helpful. It is written in Schopenhauer's terms, which Nietzsche later regretted using ("Kantian and Schopenhauerian formulae").
-- *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *Untimely Meditations* — context. The third essay, "Schopenhauer as Educator", holds Schopenhauer up as a model philosopher.
+- *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *Untimely Meditations* — context. The third essay, "Schopenhauer as Educator", presents Schopenhauer as an educator; Nietzsche later said it was really about "Nietzsche as educator".
 - *Critique of Pure Reason* (Immanuel Kant) → *Daybreak* — context. The 1886 Preface argues that all philosophers, "including Kant himself", built "under the seductive influence of morality", quoting the Critique of Pure Reason's "majestic moral edifices".
-- *Republic* (Plato) → *Beyond Good and Evil* — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and the book the struggle against it.
+- *Republic* (Plato) → *Beyond Good and Evil* — context. The Preface calls "the most dangerous of errors hitherto" a "dogmatist error-- namely, Plato's invention of Pure Spirit and the Good in Itself", and calls his readers "the heirs of all the strength which the struggle against this error has fostered".
 - *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) → *On the Genealogy of Morality* — helpful. The Preface says that on "the value of morality" he was "almost alone with my great teacher Schopenhauer", and that the issue was the "un-egoistic" instincts of pity and self-denial which Schopenhauer had deified.
 - *Phaedo* (Plato) → *Twilight of the Idols* — context. "The Problem of Socrates" opens with Socrates' dying words ("I owe a cock to the god Æsculapius"), from the end of the Phaedo.
 - *Republic* (Plato) → *Twilight of the Idols* — context. "How the 'True World' Ultimately Became a Fable" begins from Plato: its first stage is "a paraphrase of the proposition 'I, Plato, am the truth.'"
@@ -383,14 +383,14 @@ graph TD
 **Who builds on Friedrich Nietzsche**
 
 - *On the Genealogy of Morality* → *Nietzsche and Philosophy* (Gilles Deleuze) — helpful. It reads the Genealogy's method and its "noble" forces as the core of Nietzsche's philosophy.
-- *On the Genealogy of Morality* → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* (Gilles Deleuze) — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand, and assigns it alongside Anti-Oedipus.
+- *On the Genealogy of Morality* → *Anti-Oedipus (Capitalism and Schizophrenia, vol. 1)* (Gilles Deleuze) — context. A Deleuze and Guattari course recommends reading Nietzsche's Genealogy beforehand.
 - *The Birth of Tragedy* → *History of Madness* (Michel Foucault) — context. The IEP: it "resembles Friedrich Nietzsche's Birth of Tragedy in style and form", with a reason/unreason split like the Apollonian/Dionysian one.
 - *On the Genealogy of Morality* → *"Nietzsche, Genealogy, History"* (Michel Foucault) — helpful. His term "genealogy" was meant "to evoke Nietzsche's genealogy of morals"; UBC's course reads this essay straight after On the Genealogy of Morality.
 - *On the Genealogy of Morality* → *Discipline and Punish: The Birth of the Prison* (Michel Foucault) — context. Genealogy, "first deployed in Discipline and Punish", was meant to evoke Nietzsche's genealogy of morals.
 - *The Will to Power* → *The History of Sexuality, Vol. 1: The Will to Knowledge* (Michel Foucault) — context. Its French title, The Will to Knowledge, "is a reference to Nietzsche's Will to Power".
 - *The Will to Power* → *Nietzsche (lecture courses, 4 vols. in English)* (Martin Heidegger) — helpful. The first and third courses are "The Will to Power as Art" (1936–37) and "The Will to Power as Knowledge" (1939).
-- *Twilight of the Idols* → *Nietzsche (lecture courses, 4 vols. in English)* (Martin Heidegger) — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable is the short version of that overturning.
-- *Thus Spoke Zarathustra* → *Symbols of Transformation (first published as Psychology of the Unconscious)* (C. G. Jung) — context. Chapter III quotes Zarathustra and Nietzsche's poems at length; libido's demands, Jung writes, are what "Nietzsche's 'Zarathustra' teaches us this impressively".
+- *Twilight of the Idols* → *Nietzsche (lecture courses, 4 vols. in English)* (Martin Heidegger) — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable traces that history from its Platonic start ("I, Plato, am the truth").
+- *Thus Spoke Zarathustra* → *Symbols of Transformation (first published as Psychology of the Unconscious)* (C. G. Jung) — context. Chapter III appeals to Zarathustra: on what libido demands, Jung writes, "Nietzsche's 'Zarathustra' teaches us this impressively".
 - *The Birth of Tragedy* → *Psychological Types* (C. G. Jung) — context. Chapter III, "The Apollonian and the Dionysian", is a reading of Nietzsche's Birth of Tragedy as a study of types.
 - *Thus Spoke Zarathustra* → *Nietzsche's Zarathustra: Notes of the Seminar Given in 1934–1939* (C. G. Jung) — required. It is a running psychological commentary on Thus Spoke Zarathustra.
 

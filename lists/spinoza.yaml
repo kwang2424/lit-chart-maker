@@ -198,8 +198,9 @@ works:
       - work: descartes:principles
         strength: helpful
         why: >
-          Courses read Part I's definitions alongside Descartes's Principles, or read the
-          Meditations first; Spinoza's vocabulary of substance and attribute is Cartesian.
+          Garrett's course reads Part I's definitions and axioms alongside Descartes's
+          Principles I §§51–64, on substance and attribute; Duke's reads the Discourse and
+          Meditations before the Ethics.
         sources:
           - source: syl-garrett-spinoza
             locator: "schedule (Ethics I definitions with Descartes, Principles I §§51–64)"
@@ -232,7 +233,7 @@ works:
     after:
       - work: ethics
         strength: context
-        why: One course assigns selected letters with each Part of the Ethics.
+        why: One course assigns selected letters with Parts I and II of the Ethics.
         sources:
           - source: syl-ucsd-spinoza
             locator: Meetings 1 and 3
@@ -251,7 +252,7 @@ works:
     after:
       - work: ttp
         strength: context
-        why: Courses that read it take it after the Theological-Political Treatise.
+        why: The one surveyed course that reads it (Duke) takes it the week after the Theological-Political Treatise.
         sources:
           - source: syl-duke-surin
             locator: schedule

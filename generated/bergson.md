@@ -94,7 +94,7 @@ Life as a creative "élan vital" rather than mechanism or design.
 
 **Read first:**
 
-- *Timaeus* (from the [Plato list](plato.md)) — *context*. Chapter IV's history of the philosophy of Forms turns on Plato's account of time as "a moving image of eternity" (Timaeus 37 D).
+- *Timaeus* (from the [Plato list](plato.md)) — *context*. Chapter IV's account of the philosophy of Forms cites Plato's description of time as "a moving image of eternity" (Timaeus 37 D).
   - Henri Bergson, *Creative Evolution*, Chapter IV, note to Timaeus 37 D [author] ✓ checked by Claude (AI) in Mitchell trans. (1911), Project Gutenberg #26163; not yet reviewed by a person
 - *Critique of Pure Reason* (from the [Immanuel Kant list](kant.md)) — *context*. Chapter IV argues with Kant's Critique of Pure Reason directly: Kant "did not consider, in his Critique of Pure Reason, that science became less and less objective" as it moved toward the vital.
   - Henri Bergson, *Creative Evolution*, Chapter IV [author] ✓ checked by Claude (AI) in Mitchell trans. (1911), Project Gutenberg #26163; not yet reviewed by a person
@@ -146,7 +146,7 @@ graph TD
 **Builds on**
 
 - *Critique of Pure Reason* (Immanuel Kant) → *Time and Free Will: An Essay on the Immediate Data of Consciousness* — context. Its conclusion: "Kant's great mistake was to take time as a homogeneous medium"; Kant "clung to freedom, but put the self which is free outside both space and time".
-- *Timaeus* (Plato) → *Creative Evolution* — context. Chapter IV's history of the philosophy of Forms turns on Plato's account of time as "a moving image of eternity" (Timaeus 37 D).
+- *Timaeus* (Plato) → *Creative Evolution* — context. Chapter IV's account of the philosophy of Forms cites Plato's description of time as "a moving image of eternity" (Timaeus 37 D).
 - *Critique of Pure Reason* (Immanuel Kant) → *Creative Evolution* — context. Chapter IV argues with Kant's Critique of Pure Reason directly: Kant "did not consider, in his Critique of Pure Reason, that science became less and less objective" as it moved toward the vital.
 
 **Who builds on Henri Bergson**

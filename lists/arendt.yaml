@@ -131,7 +131,8 @@ works:
         strength: context
         why: >
           Heidegger's phenomenology had "the greater... lasting influence upon Arendt's
-          work", and one Arendt course opens with Being and Time.
+          work", and one Arendt course reads Being and Time in its third session, "Arendt and
+          Heidegger I".
         sources:
           - source: iep-arendt
             locator: "§1 Chronology of Life and Works"
@@ -173,8 +174,7 @@ works:
         strength: context
         why: >
           MacLachlan's course reads "What Is Freedom?" in the same session as Berlin's
-          "Two Concepts of Liberty" (1958), the best-known modern statement of the
-          question.
+          "Two Concepts of Liberty" (1958).
         sources:
           - source: syl-maclachlan-arendt
             locator: schedule, 21/10 ("Freedom")

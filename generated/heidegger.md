@@ -70,14 +70,14 @@ The analysis of human existence (Dasein): being-in-the-world, care, death, authe
 
 - It is unfinished: the published text covers the analysis of Dasein and a preliminary account of time, but not the planned later parts.
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2.8 The Unfinished Project of Being and Time [scholarly] ✓ checked by Claude (AI) in SEP online, accessed 2026-11; not yet reviewed by a person
-- Translations differ a lot. One Being and Time course tells students to use Macquarrie & Robinson and not Stambaugh's original translation.
+- Translations differ a lot. One Being and Time course tells students to use Macquarrie & Robinson and not Stambaugh's, which it calls "decidedly inferior".
   - William Blattner, Georgetown University, *PHIL 521: Heidegger's Being and Time*, required texts [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
 
 **Read first:**
 
 - *Repetition: A Venture in Experimenting Psychology* (from the [Søren Kierkegaard list](kierkegaard.md)) — *context*. Taking over a received possibility of existence in an individual way: "Following Kierkegaard, Heidegger calls this process … 'repetition'".
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2.4.2 Guilt and Resoluteness [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
-- *Physics* (from the [Aristotle list](aristotle.md)) — *context*. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time"; Aristotle's account of time is in Physics IV.
+- *Physics* (from the [Aristotle list](aristotle.md)) — *context*. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time".
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2 Being and Time [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
 - *Meditations on First Philosophy* (from the [René Descartes list](descartes.md)) — *context*. It contrasts Dasein's being-in-the-world with "the Cartesian distinction between disembodied subjects and a spatially-extended material world"; a planned Part 2 was to examine the ontology of Descartes.
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, §2 Being and Time; §2.2.1 The World and Spatiality [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
@@ -85,7 +85,7 @@ The analysis of human existence (Dasein): being-in-the-world, care, death, authe
   - Internet Encyclopedia of Philosophy, *"Martin Heidegger (1889–1976)"*, §1 Life and Works [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
   - University of Oxford, Faculty of Philosophy, *Course Descriptions: Finals*, paper 113: Husserl's work 'serves to introduce one to phenomenology, the philosophical method later developed and refined by Heidegger' [teaching] ✓ checked by Claude (AI) in Course web page, accessed 2026-11; not yet reviewed by a person
   - Tracy Colony, Bard College Berlin, *PL318: The Thought of Martin Heidegger*, course description ("radicalization of Husserlian phenomenology") [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
-- *Heidegger's Being and Time: A Reader's Guide* — *context*. Two of the surveyed courses recommend a reader's guide to read alongside it.
+- *Heidegger's Being and Time: A Reader's Guide* — *context*. Two of the surveyed courses use it alongside the text; Georgetown assigns it, Windsor recommends it.
   - William Blattner, Georgetown University, *PHIL 521: Heidegger's Being and Time*, recommended texts [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
   - University of Windsor, *Phil 470/570: Recent German Philosophy: Heidegger's Being and Time (Fall 2015)*, secondary texts [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
 
@@ -97,7 +97,7 @@ The 1927 lecture course, published in 1975.
 
 **Read first:**
 
-- *Being and Time* — *context*. Courses on Being and Time read parts of it alongside; one calls it "highly recommended".
+- *Being and Time* — *context*. Courses on Being and Time read parts of it alongside; Georgetown's assigns it as a required text.
   - William Blattner, Georgetown University, *PHIL 521: Heidegger's Being and Time*, course description [teaching] ✓ checked by Claude (AI) in Course syllabus, accessed 2026-11; not yet reviewed by a person
   - Villanova University, *Philosophy 8220: Heidegger's Being and Time (Fall 2014)*, texts [teaching] ✓ checked by Claude (AI) in Course web page, accessed 2026-11; not yet reviewed by a person
 
@@ -212,7 +212,7 @@ His lecture courses on Nietzsche. PhilPapers calls them the "canonical reading o
 
 - *The Will to Power* (from the [Friedrich Nietzsche list](nietzsche.md)) — *helpful*. The first and third courses are "The Will to Power as Art" (1936–37) and "The Will to Power as Knowledge" (1939).
   - Stanford Encyclopedia of Philosophy, *"Martin Heidegger", Stanford Encyclopedia of Philosophy*, Bibliography (N1, N3) [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
-- *Twilight of the Idols* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable is the short version of that overturning.
+- *Twilight of the Idols* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable traces that history from its Platonic start ("I, Plato, am the truth").
   - PhilPapers (ed. Paul Catanu), *Friedrich Nietzsche: category summary and key works*, key works (Heidegger 1979) [scholarly] ✓ checked by Claude (AI) in PhilPapers category page, accessed 2026-11; not yet reviewed by a person
   - Friedrich Nietzsche, *Twilight of the Idols*, "How the True World Ultimately Became a Fable" [author] ✓ checked by Claude (AI) in Ludovici trans. (1911), Project Gutenberg #52263; not yet reviewed by a person
 
@@ -329,7 +329,7 @@ graph TD
 **Builds on**
 
 - *Repetition: A Venture in Experimenting Psychology* (Søren Kierkegaard) → *Being and Time* — context. Taking over a received possibility of existence in an individual way: "Following Kierkegaard, Heidegger calls this process … 'repetition'".
-- *Physics* (Aristotle) → *Being and Time* — context. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time"; Aristotle's account of time is in Physics IV.
+- *Physics* (Aristotle) → *Being and Time* — context. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time".
 - *Meditations on First Philosophy* (René Descartes) → *Being and Time* — context. It contrasts Dasein's being-in-the-world with "the Cartesian distinction between disembodied subjects and a spatially-extended material world"; a planned Part 2 was to examine the ontology of Descartes.
 - *Logical Investigations* (Edmund Husserl) → *Being and Time* — context. Heidegger studied the Logical Investigations as a student and kept valuing it while he radically reinterpreted Husserl's phenomenology.
 - *Critique of Pure Reason* (Immanuel Kant) → *Kant and the Problem of Metaphysics* — helpful. It is an interpretation of the Critique of Pure Reason.
@@ -337,15 +337,15 @@ graph TD
 - *Sophist* (Plato) → *Plato's Sophist (lecture course, 1924–25)* — required. It is a lecture course on Plato's Sophist.
 - *Phenomenology of Spirit* (G. W. F. Hegel) → *Hegel's Phenomenology of Spirit (lecture course, 1930–31)* — required. It is a lecture course on Hegel's Phenomenology of Spirit.
 - *The Will to Power* (Friedrich Nietzsche) → *Nietzsche (lecture courses, 4 vols. in English)* — helpful. The first and third courses are "The Will to Power as Art" (1936–37) and "The Will to Power as Knowledge" (1939).
-- *Twilight of the Idols* (Friedrich Nietzsche) → *Nietzsche (lecture courses, 4 vols. in English)* — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable is the short version of that overturning.
+- *Twilight of the Idols* (Friedrich Nietzsche) → *Nietzsche (lecture courses, 4 vols. in English)* — context. It argues that Nietzsche "over-turns Platonism and completes Western metaphysics"; Twilight's "true world" fable traces that history from its Platonic start ("I, Plato, am the truth").
 
 **Who builds on Martin Heidegger**
 
-- *Being and Time* → *The Human Condition* (Hannah Arendt) — context. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course opens with Being and Time.
+- *Being and Time* → *The Human Condition* (Hannah Arendt) — context. Heidegger's phenomenology had "the greater... lasting influence upon Arendt's work", and one Arendt course reads Being and Time in its third session, "Arendt and Heidegger I".
 - *Being and Time* → *Difference and Repetition* (Gilles Deleuze) — context. Its history of how difference was subordinated to identity runs "from Plato (DR 59-63) to Heidegger (DR 64-6)".
-- *Being and Time* → *Of Grammatology* (Jacques Derrida) — context. "Deconstruction", the word all three 1967 books use for his project: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
+- *Being and Time* → *Of Grammatology* (Jacques Derrida) — context. On "deconstruction", his best-known term: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
 - *Being and Time* → *Phenomenology of Perception* (Maurice Merleau-Ponty) — context. It reflects "his deepened engagement with other thinkers in this tradition, such as Eugen Fink and Martin Heidegger".
-- *Being and Time* → *Being and Nothingness: An Essay on Phenomenological Ontology* (Jean-Paul Sartre) — context. Its "human reality" is "his gloss on Heidegger's conception of Dasein", and its account of nothingness answers Heidegger's.
+- *Being and Time* → *Being and Nothingness: An Essay on Phenomenological Ontology* (Jean-Paul Sartre) — context. Its "human reality" is "his gloss on Heidegger's conception of Dasein".
 
 ## Sources
 

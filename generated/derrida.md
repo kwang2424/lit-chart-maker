@@ -110,7 +110,7 @@ A deconstructive reading of Husserl's phenomenology of consciousness and its com
 
 - *The Confessions* (from the [Jean-Jacques Rousseau list](rousseau.md)) — *context*. Its logic of the supplement reads Rousseau, including his laments in The Confessions (OG 153–4).
   - Internet Encyclopedia of Philosophy, *"Jacques Derrida (1930—2004)"*, §3.e Supplement [scholarly] ✓ checked by Claude (AI) in IEP entry, accessed 2026-11; not yet reviewed by a person
-- *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. "Deconstruction", the word all three 1967 books use for his project: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
+- *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. On "deconstruction", his best-known term: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
   - Stanford Encyclopedia of Philosophy, *"Jacques Derrida"*, §5 Deconstruction [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
 
 ### 6. Writing and Difference (1967)
@@ -246,7 +246,7 @@ graph TD
 - *Meditations on First Philosophy* (René Descartes) → *"Cogito and the History of Madness"* — context. It criticises Foucault's early thought, "especially Foucault's interpretation of Descartes".
 - *History of Madness* (Michel Foucault) → *"Cogito and the History of Madness"* — context. "Cogito and the History of Madness" criticises Foucault's early thought, especially his reading of Descartes, and caused a lasting rupture between them.
 - *The Confessions* (Jean-Jacques Rousseau) → *Of Grammatology* — context. Its logic of the supplement reads Rousseau, including his laments in The Confessions (OG 153–4).
-- *Being and Time* (Martin Heidegger) → *Of Grammatology* — context. "Deconstruction", the word all three 1967 books use for his project: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
+- *Being and Time* (Martin Heidegger) → *Of Grammatology* — context. On "deconstruction", his best-known term: "He seems to have appropriated the term from Heidegger's use of 'destruction' in Being and Time."
 - *Phaedrus* (Plato) → *Dissemination* — helpful. "Plato's Pharmacy" is a reading of the Phaedrus; Oregon's course teaches it as "Reading Plato with Derrida".
 
 ## Sources

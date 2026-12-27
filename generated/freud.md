@@ -86,7 +86,7 @@ Dreams as disguised wish-fulfilments; chapter VII lays out his model of the mind
 
 **Reading tips:**
 
-- The IEP calls it his masterpiece, "generally regarded as his greatest work".
+- The IEP says it "is generally regarded as his greatest work".
   - Internet Encyclopedia of Philosophy, *"Sigmund Freud (1856–1939)"*, §1 Life [scholarly] ✓ checked by Claude (AI) in IEP online, accessed 2026-11; not yet reviewed by a person
 
 ### 4. The Psychopathology of Everyday Life (1901)

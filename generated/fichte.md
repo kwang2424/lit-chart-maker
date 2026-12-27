@@ -91,8 +91,8 @@ His "best-known philosophical treatise", written as a handout for students and m
 
 **Read first:**
 
-- *Concerning the Concept of the Wissenschaftslehre* — *helpful*. The manifesto announcing the system came first, and courses read it first: Hagen's seminar opens with an overview of its argument before the Foundation's principles.
-  - Thomas Sören Hoffmann, FernUniversität in Hagen, *Fichtes transzendentaler Idealismus: Grundlegung und Entfaltung (seminar, November 2024)*, sessions 1–4 [teaching] ✓ checked by Claude (AI) in Seminar page (FernUniversität in Hagen, November 2024), accessed 2026-11; not yet reviewed by a person
+- *Concerning the Concept of the Wissenschaftslehre* — *helpful*. The manifesto announcing the system came first, and Hagen's seminar takes it first: its first presentation topic is an overview of its argument, before the Foundation's principles.
+  - Thomas Sören Hoffmann, FernUniversität in Hagen, *Fichtes transzendentaler Idealismus: Grundlegung und Entfaltung (seminar, November 2024)*, presentation topics (Referatthemen) 1–3 [teaching] ✓ checked by Claude (AI) in Seminar page (FernUniversität in Hagen, November 2024), accessed 2026-11; not yet reviewed by a person
 - *Critique of Pure Reason* (from the [Immanuel Kant list](kant.md)) — *helpful*. Fichte presents it as completing Kant: "Kant's celebrated question, which he placed at the head of his Critic of Pure Reason, How are synthetical judgments à priori possible? has now been answered."
   - J. G. Fichte, *The Science of Knowledge, with Concerning the Concept (Kroeger trans., 1889)*, Part I, §3 [author] ✓ checked by Claude (AI) in Kroeger trans. (1889), archive.org/details/scienceofknowle00fich; not yet reviewed by a person
 - *Discourse on the Method* (from the [René Descartes list](descartes.md)) — *context*. Its first principle is compared with Descartes: "Before Kant, Descartes has suggested a similar one, Cogito, ergo sum."
@@ -232,7 +232,7 @@ graph TD
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *Encyclopaedia of the Philosophical Sciences (esp. Part I, the "Lesser Logic")* (G. W. F. Hegel) — context. The Logic credits Fichte: "To the philosophy of Fichte belongs the great merit of having called attention to the need of exhibiting the necessity of these categories and giving a genuine deduction of them."
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *Of the I as Principle of Philosophy* (F. W. J. Schelling) — helpful. Fichte's Wissenschaftslehre, "along with Kant's Critique of Judgment ... proved to be of decisive importance for Schelling's early philosophical career".
 - *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *System of Transcendental Idealism* (F. W. J. Schelling) — helpful. With the Naturphilosophie it "wavers between a Spinozist and a Fichtean approach to the 'unconditioned'"; the SEP's Fichte here is the Wissenschaftslehre of 1794.
-- *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — context. §7 sets its starting point against "the idealism of Fichte", which "reduces the object to the effect of the subject", and calls Fichte's "philosophy of appearance" the one example of deriving the object from the subject.
+- *Foundation of the Entire Wissenschaftslehre (Science of Knowledge)* → *The World as Will and Representation, vol. 1* (Arthur Schopenhauer) — context. §5 rejects "the idealism of Fichte", which "reduces the object to the effect of the subject", and §7 calls Fichte's "philosophy of appearance" the one example of deriving the object from the subject.
 
 ## Sources
 

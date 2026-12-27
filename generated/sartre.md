@@ -115,7 +115,7 @@ Being-for-itself and being-in-itself, negation and freedom, bad faith, the look 
 
 - *The Transcendence of the Ego* — *helpful*. UVic's course reads The Transcendence of the Ego and The Imaginary as the early account of consciousness that "appeared a few years later in Being and Nothingness".
   - Allison Barnes, University of Victoria, *PHIL 311: Sartre's early philosophy (Spring 2017)*, course description [teaching] ✓ checked by Claude (AI) in Course outline (PDF, Spring 2017), accessed 2026-11; not yet reviewed by a person
-- *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. Its "human reality" is "his gloss on Heidegger's conception of Dasein", and its account of nothingness answers Heidegger's.
+- *Being and Time* (from the [Martin Heidegger list](heidegger.md)) — *context*. Its "human reality" is "his gloss on Heidegger's conception of Dasein".
   - Stanford Encyclopedia of Philosophy, *"Jean-Paul Sartre"*, §4.1 Negation and Freedom [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
 - *Phenomenology of Spirit* (from the [G. W. F. Hegel list](hegel.md)) — *context*. Its chapter on concrete relations with others is "essentially a restatement of the 'master-slave' stage of Hegel's struggle for recognition without the possibility of its overcoming".
   - Stanford Encyclopedia of Philosophy, *"Jean-Paul Sartre"*, §4.3 The Look, Shame and Intersubjectivity [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
@@ -204,7 +204,7 @@ graph TD
 **Builds on**
 
 - *Ideas I (Ideas Pertaining to a Pure Phenomenology: General Introduction to Pure Phenomenology)* (Edmund Husserl) → *The Transcendence of the Ego* — helpful. It "engages in a much more critical way with the conception of the 'transcendental ego' presented in Husserl's Ideas" and defends a realistic reading of intentionality.
-- *Being and Time* (Martin Heidegger) → *Being and Nothingness: An Essay on Phenomenological Ontology* — context. Its "human reality" is "his gloss on Heidegger's conception of Dasein", and its account of nothingness answers Heidegger's.
+- *Being and Time* (Martin Heidegger) → *Being and Nothingness: An Essay on Phenomenological Ontology* — context. Its "human reality" is "his gloss on Heidegger's conception of Dasein".
 - *Phenomenology of Spirit* (G. W. F. Hegel) → *Being and Nothingness: An Essay on Phenomenological Ontology* — context. Its chapter on concrete relations with others is "essentially a restatement of the 'master-slave' stage of Hegel's struggle for recognition without the possibility of its overcoming".
 
 **Who builds on Jean-Paul Sartre**

@@ -204,8 +204,9 @@ works:
       - work: gardner-cpr
         strength: context
         why: >
-          Three of the surveyed courses recommend Gardner's guide as the accessible
-          commentary, "presented in the same order as the text". Read it alongside.
+          Three course syllabi (two of them by the same instructor) recommend Gardner's guide
+          as the introductory commentary, "presented in the same order as the text"; Oregon's
+          requires reading a commentary alongside the text.
         sources:
           - source: syl-ufl-kant
             locator: recommended secondary reading

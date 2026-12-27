@@ -86,7 +86,7 @@ Collected Works vol. 5. Long and dense with mythology. Jung later revised it com
 
 **Read first:**
 
-- *Thus Spoke Zarathustra* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. Chapter III quotes Zarathustra and Nietzsche's poems at length; libido's demands, Jung writes, are what "Nietzsche's 'Zarathustra' teaches us this impressively".
+- *Thus Spoke Zarathustra* (from the [Friedrich Nietzsche list](nietzsche.md)) — *context*. Chapter III appeals to Zarathustra: on what libido demands, Jung writes, "Nietzsche's 'Zarathustra' teaches us this impressively".
   - C. G. Jung, *Psychology of the Unconscious (Hinkle trans., 1916)*, Chapter III (The Hymn of Creation) [author] ✓ checked by Claude (AI) in Hinkle trans. (1916), Project Gutenberg #65903; not yet reviewed by a person
 - *The Interpretation of Dreams* (from the [Sigmund Freud list](freud.md)) — *helpful*. It is Jung's "first important statement of his independent position"; it widens Freud's idea of libido from sexuality to psychic energy in general.
   - Princeton University Press, *Collected Works of C. G. Jung, Vol. 5 (Symbols of Transformation), volume description*, volume description [scholarly] ✓ checked by Claude (AI) in Princeton University Press website, accessed 2026-11; not yet reviewed by a person
@@ -267,7 +267,7 @@ graph TD
 **Builds on**
 
 - *The Interpretation of Dreams* (Sigmund Freud) → *The Theory of Psychoanalysis* — helpful. Jung says these lectures are where he first defines his own theoretical position toward Freud's principles.
-- *Thus Spoke Zarathustra* (Friedrich Nietzsche) → *Symbols of Transformation (first published as Psychology of the Unconscious)* — context. Chapter III quotes Zarathustra and Nietzsche's poems at length; libido's demands, Jung writes, are what "Nietzsche's 'Zarathustra' teaches us this impressively".
+- *Thus Spoke Zarathustra* (Friedrich Nietzsche) → *Symbols of Transformation (first published as Psychology of the Unconscious)* — context. Chapter III appeals to Zarathustra: on what libido demands, Jung writes, "Nietzsche's 'Zarathustra' teaches us this impressively".
 - *The Interpretation of Dreams* (Sigmund Freud) → *Symbols of Transformation (first published as Psychology of the Unconscious)* — helpful. It is Jung's "first important statement of his independent position"; it widens Freud's idea of libido from sexuality to psychic energy in general.
 - *Critique of Pure Reason* (Immanuel Kant) → *Psychological Types* — context. Chapter I, on the ontological argument, says "Kant's reasoning should be final" and quotes the Critique of Pure Reason at length.
 - *The Birth of Tragedy* (Friedrich Nietzsche) → *Psychological Types* — context. Chapter III, "The Apollonian and the Dionysian", is a reading of Nietzsche's Birth of Tragedy as a study of types.

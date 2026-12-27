@@ -76,7 +76,7 @@ The state of nature, property, consent and the right to rebel: "sovereignty resi
 
 **Read first:**
 
-- *Leviathan* (from the [Thomas Hobbes list](hobbes.md)) — *context*. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies and Florida's course read Locke straight after Hobbes.
+- *Leviathan* (from the [Thomas Hobbes list](hobbes.md)) — *context*. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies reads the Second Treatise in the same week as Leviathan.
   - Stanford Encyclopedia of Philosophy, *"Locke's Political Philosophy"*, §1 Natural Law and Natural Rights [scholarly] ✓ checked by Claude (AI) in SEP entry, accessed 2026-11; not yet reviewed by a person
   - Directed Studies, Yale University, *Historical and Political Thought (Spring 2023)*, weeks 2–4 [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF), accessed 2026-11; not yet reviewed by a person
 
@@ -133,14 +133,14 @@ graph TD
 **Builds on**
 
 - *Meditations on First Philosophy* (René Descartes) → *An Essay Concerning Human Understanding* — context. The SEP: "In writing An Essay Concerning Human Understanding Locke adopted Descartes' 'way of ideas'", though it is "transformed so as to become an organic part of Locke's philosophy".
-- *Leviathan* (Thomas Hobbes) → *Second Treatise of Government* — context. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies and Florida's course read Locke straight after Hobbes.
+- *Leviathan* (Thomas Hobbes) → *Second Treatise of Government* — context. The language of natural rights "gained prominence through the writings of thinkers in the generation before Locke, such as Grotius and Hobbes". Yale's Directed Studies reads the Second Treatise in the same week as Leviathan.
 
 **Who builds on John Locke**
 
 - *An Essay Concerning Human Understanding* → *A Treatise of Human Nature* (David Hume) — context. It recasts Locke's terms: "Perhaps I rather restore the word, idea, to its original sense, from which Mr Locke had perverted it, in making it stand for all our perceptions."
 - *An Essay Concerning Human Understanding* → *An Enquiry concerning Human Understanding* (David Hume) — context. Its account of the idea of power answers Locke: "Mr. Locke, in his chapter of power, says that, finding from experience, that there are several new productions in nature…"
 - *An Essay Concerning Human Understanding* → *Critique of Pure Reason* (Immanuel Kant) — context. The Preface recalls the hope of settling metaphysics "by a kind of physiology of the human understanding—that of the celebrated Locke"; the Deduction thanks "the celebrated Locke for having first opened the way for this inquiry".
-- *An Essay Concerning Human Understanding* → *Discourse on the Origin of Inequality (Second Discourse)* (Jean-Jacques Rousseau) — context. Part II invokes "the axiom of the wise Locke, Where there is no property, there can be no injury", from the Essay (IV.iii.18).
+- *An Essay Concerning Human Understanding* → *Discourse on the Origin of Inequality (Second Discourse)* (Jean-Jacques Rousseau) — context. Part II invokes "the axiom of the wise Locke, Where there is no property, there can be no injury"; in the Essay (IV.iii.18) Locke writes "Where there is no property there is no injustice".
 - *Second Treatise of Government* → *Natural Right and History* (Leo Strauss) — context. The SEP: "Leo Strauss (1953), and many of his followers, take rights to be paramount, going so far as to portray Locke's position as essentially similar to that of Hobbes."
 
 ## Sources

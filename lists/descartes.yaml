@@ -229,7 +229,7 @@ works:
     after:
       - work: meditations
         strength: helpful
-        why: Elisabeth's questions probe "the implications of his commitment to mind-body dualism", the dualism of the Meditations.
+        why: Elisabeth's questions probe "the implications of his commitment to mind-body dualism".
         sources:
           - source: sep-descartes-works
             locator: "§4 The Principles"

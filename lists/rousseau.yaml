@@ -116,12 +116,17 @@ works:
         strength: context
         why: >
           Part II invokes "the axiom of the wise Locke, Where there is no property,
-          there can be no injury", from the Essay (IV.iii.18).
+          there can be no injury"; in the Essay (IV.iii.18) Locke writes "Where there is no
+          property there is no injustice".
         sources:
           - source: rousseau-inequality-text
             locator: "Part II"
             verified: true
             checked_in: "Project Gutenberg #11136"
+          - source: locke-essay-text
+            locator: "Book IV, ch. iii, §18"
+            verified: true
+            checked_in: "Project Gutenberg #10616"
       - work: first-discourse
         strength: context
         why: >

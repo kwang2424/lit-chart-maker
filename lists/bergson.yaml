@@ -127,7 +127,7 @@ works:
       - work: plato:timaeus
         strength: context
         why: >
-          Chapter IV's history of the philosophy of Forms turns on Plato's account of
+          Chapter IV's account of the philosophy of Forms cites Plato's description of
           time as "a moving image of eternity" (Timaeus 37 D).
         sources:
           - source: bergson-ce-text

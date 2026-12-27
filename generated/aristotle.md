@@ -111,7 +111,7 @@ The structure of scientific knowledge and demonstration (SEP §2). UCSD's course
 
 **Read first:**
 
-- *Prior Analytics* — *helpful*. Both ordered courses that teach the logic read the Prior Analytics, on the syllogism, before the Posterior Analytics, on demonstration.
+- *Prior Analytics* — *helpful*. Both ordered courses that teach the logic take their Prior Analytics unit, on the syllogism, before their Posterior Analytics unit, on demonstration (UVM also sets one short Posterior Analytics passage in its first week).
   - Monte Ransome Johnson, UC San Diego, *PHIL 101: Aristotle (Winter 2019)*, weeks 3–4 [teaching] ✓ checked by Claude (AI) in Course syllabus (PDF, Winter 2019), accessed 2026-11; not yet reviewed by a person
   - J. Bailly, University of Vermont, *Aristotle on Everything (Fall 2024)*, weeks 6–8 [teaching] ✓ checked by Claude (AI) in Course syllabus (web page, Fall 2024), accessed 2026-11; not yet reviewed by a person
 
@@ -225,7 +225,7 @@ graph TD
 **Who builds on Aristotle**
 
 - *Metaphysics* → *Encyclopaedia of the Philosophical Sciences (esp. Part I, the "Lesser Logic")* (G. W. F. Hegel) — context. The Encyclopaedia closes (§577) with a long Greek quotation from Aristotle's Metaphysics, Book XII, on thought thinking itself; the Philosophy of Mind also credits Aristotle's "entelechy of thought" with "surmounting the Platonic Idea".
-- *Physics* → *Being and Time* (Martin Heidegger) — context. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time"; Aristotle's account of time is in Physics IV.
+- *Physics* → *Being and Time* (Martin Heidegger) — context. Its planned Part 2 was to show that "the ontologies of Aristotle, Descartes, and Kant all rest on a conception of time".
 - *Categories* → *Critique of Pure Reason* (Immanuel Kant) — context. Kant names his table of pure concepts after Aristotle's: "These conceptions we shall, with Aristotle, call categories, our purpose being originally identical with his, notwithstanding the great difference in the execution."
 - *Politics* → *The Social Contract* (Jean-Jacques Rousseau) — context. Book I ch. 2 answers Aristotle's claim that "some are born for slavery, and others for dominion": "Aristotle was right; but he took the effect for the cause."
 - *Politics* → *The City and Man* (Leo Strauss) — helpful. Its first essay is on Aristotle's Politics, "especially important as one of Strauss's few writings on the philosopher who largely shaped Strauss's conception of antiquity".

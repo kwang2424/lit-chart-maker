@@ -155,9 +155,8 @@ works:
       - work: nietzsche:zarathustra
         strength: context
         why: >
-          Chapter III quotes Zarathustra and Nietzsche's poems at length; libido's
-          demands, Jung writes, are what "Nietzsche's 'Zarathustra' teaches us this
-          impressively".
+          Chapter III appeals to Zarathustra: on what libido demands, Jung writes,
+          "Nietzsche's 'Zarathustra' teaches us this impressively".
         sources:
           - source: jung-psy-unconscious-text
             locator: "Chapter III (The Hymn of Creation)"
